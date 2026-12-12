@@ -1,0 +1,23 @@
+# Python / IDE
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.idea/
+.vscode/
+
+# Credentials and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Local model extractions and reviewer files (may contain new/private passages)
+output_hybrid/model_extractions.json
+output_hybrid/review_sheet.csv
+output_hybrid/evaluation.json
+*.log
+.DS_Store
+Thumbs.db
