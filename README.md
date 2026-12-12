@@ -4,7 +4,7 @@ Ontology-guided historical narrative interpretation
 
 **Research prototype | Knowledge Representation & Extraction | University of Bologna**
 
-[Explore the Hybrid Evidence Browser](https://shabnamkf.github.io/cyrus-unspoken-hybrid/) · [Original Rule-Based Project](https://github.com/shabnamkf/cyrus-unspoken)
+[Explore the Hybrid Evidence Browser](https://shabnamkf.github.io/cyrus-unspoken-hybrid/web/hybrid_index.html) · [Original Rule-Based Project](https://github.com/shabnamkf/cyrus-unspoken)
 
 *Cyrus Unspoken* models how different sources portray Cyrus the Great. Rather than treating a role such as **Restorer** as a timeless fact about Cyrus, it represents the role as a **source-specific Depiction**, linked to the excerpt, narrated action, inference method, and evidence.
 
