@@ -1,0 +1,14 @@
+PREFIX cu: <https://example.org/cyrus-unspoken/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT ?text ?agentLabel ?actionType ?roleLabel ?evidence ?ruleLabel
+WHERE {
+ ?depiction a cu:Depiction ; cu:derivedFromClaim ?claim ; cu:hasEvidence ?excerpt ;
+      cu:hasSubject ?agent ; cu:triggeredBy ?action ; cu:portraysAs ?role ;
+      cu:hasEvidenceSpan ?span ; cu:derivedBy ?rule ; cu:hasReviewStatus cu:Approved .
+ ?excerpt cu:paraphrase ?text .
+ ?agent rdfs:label ?agentLabel .
+ ?role rdfs:label ?roleLabel .
+ ?action cu:actionCategory ?actionType .
+ ?span cu:spanText ?evidence .
+ ?rule rdfs:label ?ruleLabel .
+} ORDER BY ?text

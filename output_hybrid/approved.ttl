@@ -1,0 +1,116 @@
+@prefix cu: <https://example.org/cyrus-unspoken/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+cu:hybrid_depiction_D01_b627b6c8_0_0 a cu:Depiction ;
+    cu:derivedBy cu:CuratedReviewRule ;
+    cu:derivedFromClaim cu:hybrid_claim_D01_b627b6c8_0 ;
+    cu:hasEvidence cu:hybrid_excerpt_D01_b627b6c8 ;
+    cu:hasEvidenceSpan cu:hybrid_span_role_D01_b627b6c8_0_0 ;
+    cu:hasReviewStatus cu:Approved ;
+    cu:hasSubject cu:Cyrus ;
+    cu:interpretationMethod cu:CuratedDemoMethod ;
+    cu:portraysAs cu:Restorer ;
+    cu:triggeredBy cu:hybrid_action_D01_b627b6c8_0 .
+
+cu:hybrid_depiction_D01_b627b6c8_1_0 a cu:Depiction ;
+    cu:derivedBy cu:CuratedReviewRule ;
+    cu:derivedFromClaim cu:hybrid_claim_D01_b627b6c8_1 ;
+    cu:hasEvidence cu:hybrid_excerpt_D01_b627b6c8 ;
+    cu:hasEvidenceSpan cu:hybrid_span_role_D01_b627b6c8_1_0 ;
+    cu:hasReviewStatus cu:Approved ;
+    cu:hasSubject cu:Cyrus ;
+    cu:interpretationMethod cu:CuratedDemoMethod ;
+    cu:portraysAs cu:IdealRuler ;
+    cu:triggeredBy cu:hybrid_action_D01_b627b6c8_1 .
+
+cu:hybrid_depiction_D04_1dafca8e_0_0 a cu:Depiction ;
+    cu:derivedBy cu:CuratedReviewRule ;
+    cu:derivedFromClaim cu:hybrid_claim_D04_1dafca8e_0 ;
+    cu:hasEvidence cu:hybrid_excerpt_D04_1dafca8e ;
+    cu:hasEvidenceSpan cu:hybrid_span_role_D04_1dafca8e_0_0 ;
+    cu:hasReviewStatus cu:Approved ;
+    cu:hasSubject cu:Cyrus ;
+    cu:interpretationMethod cu:CuratedDemoMethod ;
+    cu:portraysAs cu:Conqueror ;
+    cu:triggeredBy cu:hybrid_action_D04_1dafca8e_0 .
+
+cu:hybrid_depiction_D04_1dafca8e_1_0 a cu:Depiction ;
+    cu:derivedBy cu:CuratedReviewRule ;
+    cu:derivedFromClaim cu:hybrid_claim_D04_1dafca8e_1 ;
+    cu:hasEvidence cu:hybrid_excerpt_D04_1dafca8e ;
+    cu:hasEvidenceSpan cu:hybrid_span_role_D04_1dafca8e_1_0 ;
+    cu:hasReviewStatus cu:Approved ;
+    cu:hasSubject cu:hybrid_actor_Araspes_e5ec7fc0 ;
+    cu:interpretationMethod cu:CuratedDemoMethod ;
+    cu:portraysAs cu:hybrid_role_MercifulProtector_fa890190 ;
+    cu:triggeredBy cu:hybrid_action_D04_1dafca8e_1 .
+
+cu:hybrid_depiction_D05_1a2e7dcc_0_0 a cu:Depiction ;
+    cu:derivedBy cu:CuratedReviewRule ;
+    cu:derivedFromClaim cu:hybrid_claim_D05_1a2e7dcc_0 ;
+    cu:hasEvidence cu:hybrid_excerpt_D05_1a2e7dcc ;
+    cu:hasEvidenceSpan cu:hybrid_span_role_D05_1a2e7dcc_0_0 ;
+    cu:hasReviewStatus cu:Approved ;
+    cu:hasSubject cu:Cyrus ;
+    cu:interpretationMethod cu:CuratedDemoMethod ;
+    cu:portraysAs cu:hybrid_role_DynasticLegitimizer_25d0b02f ;
+    cu:triggeredBy cu:hybrid_action_D05_1a2e7dcc_0 .
+
+cu:hybrid_depiction_D07_d0af77a7_0_0 a cu:Depiction ;
+    cu:derivedBy cu:CuratedReviewRule ;
+    cu:derivedFromClaim cu:hybrid_claim_D07_d0af77a7_0 ;
+    cu:hasEvidence cu:hybrid_excerpt_D07_d0af77a7 ;
+    cu:hasEvidenceSpan cu:hybrid_span_role_D07_d0af77a7_0_0 ;
+    cu:hasReviewStatus cu:Approved ;
+    cu:hasSubject cu:Cyrus ;
+    cu:interpretationMethod cu:CuratedDemoMethod ;
+    cu:portraysAs cu:Restorer ;
+    cu:triggeredBy cu:hybrid_action_D07_d0af77a7_0 .
+
+cu:hybrid_depiction_D07_d0af77a7_1_0 a cu:Depiction ;
+    cu:derivedBy cu:CuratedReviewRule ;
+    cu:derivedFromClaim cu:hybrid_claim_D07_d0af77a7_1 ;
+    cu:hasEvidence cu:hybrid_excerpt_D07_d0af77a7 ;
+    cu:hasEvidenceSpan cu:hybrid_span_role_D07_d0af77a7_1_0 ;
+    cu:hasReviewStatus cu:Approved ;
+    cu:hasSubject cu:Cyrus ;
+    cu:interpretationMethod cu:CuratedDemoMethod ;
+    cu:portraysAs cu:hybrid_role_ReliefProvider_2476ce3f ;
+    cu:triggeredBy cu:hybrid_action_D07_d0af77a7_1 .
+
+cu:hybrid_depiction_D08_d247fc65_0_0 a cu:Depiction ;
+    cu:derivedBy cu:CuratedReviewRule ;
+    cu:derivedFromClaim cu:hybrid_claim_D08_d247fc65_0 ;
+    cu:hasEvidence cu:hybrid_excerpt_D08_d247fc65 ;
+    cu:hasEvidenceSpan cu:hybrid_span_role_D08_d247fc65_0_0 ;
+    cu:hasReviewStatus cu:Approved ;
+    cu:hasSubject cu:hybrid_actor_The_army_8968d125 ;
+    cu:interpretationMethod cu:CuratedDemoMethod ;
+    cu:portraysAs cu:Conqueror ;
+    cu:triggeredBy cu:hybrid_action_D08_d247fc65_0 .
+
+cu:hybrid_depiction_D11_2aecefe6_0_0 a cu:Depiction ;
+    cu:derivedBy cu:CuratedReviewRule ;
+    cu:derivedFromClaim cu:hybrid_claim_D11_2aecefe6_0 ;
+    cu:hasEvidence cu:hybrid_excerpt_D11_2aecefe6 ;
+    cu:hasEvidenceSpan cu:hybrid_span_role_D11_2aecefe6_0_0 ;
+    cu:hasReviewStatus cu:Approved ;
+    cu:hasSubject cu:Cyrus ;
+    cu:interpretationMethod cu:CuratedDemoMethod ;
+    cu:portraysAs cu:hybrid_role_Lawgiver_6706fa51 ;
+    cu:triggeredBy cu:hybrid_action_D11_2aecefe6_0 .
+
+cu:hybrid_depiction_D11_2aecefe6_1_0 a cu:Depiction ;
+    cu:derivedBy cu:CuratedReviewRule ;
+    cu:derivedFromClaim cu:hybrid_claim_D11_2aecefe6_1 ;
+    cu:hasEvidence cu:hybrid_excerpt_D11_2aecefe6 ;
+    cu:hasEvidenceSpan cu:hybrid_span_role_D11_2aecefe6_1_0 ;
+    cu:hasReviewStatus cu:Approved ;
+    cu:hasSubject cu:Cyrus ;
+    cu:interpretationMethod cu:CuratedDemoMethod ;
+    cu:portraysAs cu:hybrid_role_Mediator_2301623d ;
+    cu:triggeredBy cu:hybrid_action_D11_2aecefe6_1 .
+
+cu:CuratedReviewRule a cu:Rule ;
+    rdfs:label "Curated demonstration annotation" .
+

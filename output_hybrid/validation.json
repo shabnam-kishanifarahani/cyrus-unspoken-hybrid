@@ -1,0 +1,8 @@
+{
+  "structural": "passed",
+  "shacl": {
+    "status": "subset_passed",
+    "details": "SHACL-Core subset passed; full pySHACL package unavailable"
+  },
+  "legacy_included": true
+}

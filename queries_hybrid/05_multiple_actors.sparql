@@ -1,0 +1,6 @@
+PREFIX cu: <https://example.org/cyrus-unspoken/>
+SELECT ?text (COUNT(DISTINCT ?agent) AS ?agents) (COUNT(DISTINCT ?claim) AS ?claims)
+WHERE {
+ ?excerpt a cu:Excerpt ; cu:inDataset ?dataset ; cu:paraphrase ?text ; cu:hasNarrativeClaim ?claim .
+ ?claim cu:claimAgent ?agent .
+} GROUP BY ?excerpt ?text HAVING(COUNT(DISTINCT ?agent) > 1) ORDER BY ?text

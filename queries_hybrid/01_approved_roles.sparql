@@ -1,0 +1,8 @@
+PREFIX cu: <https://example.org/cyrus-unspoken/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT ?roleLabel (COUNT(?depiction) AS ?count)
+WHERE {
+ ?depiction a cu:Depiction ; cu:derivedFromClaim ?claim ; cu:portraysAs ?role ; cu:hasReviewStatus cu:Approved .
+ ?role rdfs:label ?roleLabel .
+}
+GROUP BY ?roleLabel ORDER BY ?roleLabel

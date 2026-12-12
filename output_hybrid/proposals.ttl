@@ -1,0 +1,42 @@
+@prefix cu: <https://example.org/cyrus-unspoken/> .
+
+cu:hybrid_proposal_D03_d55b52a5_0_0 a cu:AIProposal ;
+    cu:hasReviewStatus cu:Pending ;
+    cu:interpretationMethod cu:LLMMethod ;
+    cu:proposalEvidence cu:hybrid_span_role_D03_d55b52a5_0_0 ;
+    cu:proposalExplanation "A possible restoration, not established" ;
+    cu:proposalForClaim cu:hybrid_claim_D03_d55b52a5_0 ;
+    cu:proposedRole cu:Restorer .
+
+cu:hybrid_proposal_D06_5ebca0cc_0_0 a cu:AIProposal ;
+    cu:hasReviewStatus cu:Pending ;
+    cu:interpretationMethod cu:LLMMethod ;
+    cu:proposalEvidence cu:hybrid_span_role_D06_5ebca0cc_0_0 ;
+    cu:proposalExplanation "An attributed positive portrayal, disputed" ;
+    cu:proposalForClaim cu:hybrid_claim_D06_5ebca0cc_0 ;
+    cu:proposedRole cu:hybrid_role_MercifulRuler_bf8a8235 .
+
+cu:hybrid_proposal_D06_5ebca0cc_1_0 a cu:AIProposal ;
+    cu:hasReviewStatus cu:Pending ;
+    cu:interpretationMethod cu:LLMMethod ;
+    cu:proposalEvidence cu:hybrid_span_role_D06_5ebca0cc_1_0 ;
+    cu:proposalExplanation "A conflicting attributed portrayal" ;
+    cu:proposalForClaim cu:hybrid_claim_D06_5ebca0cc_1 ;
+    cu:proposedRole cu:hybrid_role_CruelRuler_f94f1b32 .
+
+cu:hybrid_proposal_D09_3f375487_1_0 a cu:AIProposal ;
+    cu:hasReviewStatus cu:Pending ;
+    cu:interpretationMethod cu:LLMMethod ;
+    cu:proposalEvidence cu:hybrid_span_role_D09_3f375487_1_0 ;
+    cu:proposalExplanation "An attributed contrary statement" ;
+    cu:proposalForClaim cu:hybrid_claim_D09_3f375487_1 ;
+    cu:proposedRole cu:hybrid_role_Liberator_febbd615 .
+
+cu:hybrid_proposal_D10_f0dd3c3a_0_0 a cu:AIProposal ;
+    cu:hasReviewStatus cu:Pending ;
+    cu:interpretationMethod cu:LLMMethod ;
+    cu:proposalEvidence cu:hybrid_span_role_D10_f0dd3c3a_0_0 ;
+    cu:proposalExplanation "Unverified reported conquest" ;
+    cu:proposalForClaim cu:hybrid_claim_D10_f0dd3c3a_0 ;
+    cu:proposedRole cu:Conqueror .
+

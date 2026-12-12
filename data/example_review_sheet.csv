@@ -1,0 +1,16 @@
+excerpt_id,claim_index,role_index,actor,action,role,claim_evidence,role_evidence,polarity,epistemic_status,eligible,approve
+D01,0,0,Cyrus,restored,Restorer,restored the damaged shrine,restored the damaged shrine,positive,asserted,yes,no
+D01,1,0,Cyrus,rewarded,IdealRuler,rewarded its workers,rewarded its workers,positive,asserted,yes,no
+D03,0,0,Cyrus,repaired,Restorer,may have repaired the temple,may have repaired the temple,positive,uncertain,no,no
+D04,0,0,Cyrus,captured,Conqueror,Cyrus captured the fortress,captured the fortress,positive,asserted,yes,no
+D04,1,0,Araspes,spared,MercifulProtector,Araspes spared the captives,spared the captives,positive,asserted,yes,no
+D05,0,0,Cyrus,listed,DynasticLegitimizer,listed his ancestry and royal titles,listed his ancestry and royal titles,positive,asserted,yes,no
+D06,0,0,Cyrus,was merciful,MercifulRuler,Cyrus was merciful,Cyrus was merciful,positive,disputed,no,no
+D06,1,0,Cyrus,calls him cruel,CruelRuler,calls him cruel,calls him cruel,positive,disputed,no,no
+D07,0,0,Cyrus,repaired,Restorer,repaired the city walls,repaired the city walls,positive,asserted,yes,no
+D07,1,0,Cyrus,sent food,ReliefProvider,sent food to displaced families,sent food to displaced families,positive,asserted,yes,no
+D08,0,0,The army,entered,Conqueror,The army entered Babylon,The army entered Babylon,positive,asserted,yes,no
+D09,1,0,Cyrus,freed,Liberator,some writers said he did,some writers said he did,positive,reported,no,no
+D10,0,0,Cyrus,conquered,Conqueror,believed to have conquered the region,believed to have conquered the region,positive,reported,no,no
+D11,0,0,Cyrus,established,Lawgiver,established new courts,established new courts,positive,asserted,yes,no
+D11,1,0,Cyrus,resolved,Mediator,resolved disputes peacefully,resolved disputes peacefully,positive,asserted,yes,no

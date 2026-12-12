@@ -1,0 +1,11 @@
+PREFIX cu: <https://example.org/cyrus-unspoken/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT ?text ?actor ?role ?rationale ?status
+WHERE {
+ ?proposal a cu:AIProposal ; cu:proposalForClaim ?claim ; cu:proposedRole ?roleNode ;
+           cu:proposalExplanation ?rationale ; cu:hasReviewStatus ?status .
+ ?excerpt cu:hasNarrativeClaim ?claim ; cu:paraphrase ?text .
+ ?claim cu:claimAgent ?agent .
+ ?agent rdfs:label ?actor .
+ ?roleNode rdfs:label ?role .
+} ORDER BY ?text

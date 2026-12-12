@@ -1,0 +1,11 @@
+{
+  "description": "INDEPENDENT reviewers must annotate unseen passages; this is only a blank schema template.",
+  "labels": {
+    "EXCERPT_ID": [
+      [
+        "ActorName",
+        "RoleName"
+      ]
+    ]
+  }
+}

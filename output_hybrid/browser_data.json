@@ -1,0 +1,412 @@
+[
+  {
+    "id": "D01",
+    "text": "Cyrus restored the damaged shrine and rewarded its workers.",
+    "source": "Constructed methodological test cases (not a historical source)",
+    "locator": "D01",
+    "source_url": "",
+    "narrated_period": "Unspecified fictional setting",
+    "narrator_period": "Modern constructed exercise",
+    "synthetic": true,
+    "claims": [
+      {
+        "actor": "Cyrus",
+        "action": "restored",
+        "action_type": "Restoration",
+        "polarity": "positive",
+        "epistemic_status": "asserted",
+        "evidence": "restored the damaged shrine",
+        "roles": [
+          {
+            "label": "Restorer",
+            "evidence": "restored the damaged shrine",
+            "rationale": "Restoration is foregrounded",
+            "reviewed": true
+          }
+        ]
+      },
+      {
+        "actor": "Cyrus",
+        "action": "rewarded",
+        "action_type": "Rewarding",
+        "polarity": "positive",
+        "epistemic_status": "asserted",
+        "evidence": "rewarded its workers",
+        "roles": [
+          {
+            "label": "IdealRuler",
+            "evidence": "rewarded its workers",
+            "rationale": "The passage portrays rewarding workers positively",
+            "reviewed": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "D02",
+    "text": "Cyrus did not rebuild the sanctuary.",
+    "source": "Constructed methodological test cases (not a historical source)",
+    "locator": "D02",
+    "source_url": "",
+    "narrated_period": "Unspecified fictional setting",
+    "narrator_period": "Modern constructed exercise",
+    "synthetic": true,
+    "claims": [
+      {
+        "actor": "Cyrus",
+        "action": "rebuild",
+        "action_type": "Restoration",
+        "polarity": "negative",
+        "epistemic_status": "asserted",
+        "evidence": "did not rebuild the sanctuary",
+        "roles": []
+      }
+    ]
+  },
+  {
+    "id": "D03",
+    "text": "Some chroniclers claimed that Cyrus may have repaired the temple.",
+    "source": "Constructed methodological test cases (not a historical source)",
+    "locator": "D03",
+    "source_url": "",
+    "narrated_period": "Unspecified fictional setting",
+    "narrator_period": "Modern constructed exercise",
+    "synthetic": true,
+    "claims": [
+      {
+        "actor": "Cyrus",
+        "action": "repaired",
+        "action_type": "Restoration",
+        "polarity": "positive",
+        "epistemic_status": "uncertain",
+        "evidence": "may have repaired the temple",
+        "roles": [
+          {
+            "label": "Restorer",
+            "evidence": "may have repaired the temple",
+            "rationale": "A possible restoration, not established",
+            "reviewed": false
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "D04",
+    "text": "Cyrus captured the fortress, but Araspes spared the captives.",
+    "source": "Constructed methodological test cases (not a historical source)",
+    "locator": "D04",
+    "source_url": "",
+    "narrated_period": "Unspecified fictional setting",
+    "narrator_period": "Modern constructed exercise",
+    "synthetic": true,
+    "claims": [
+      {
+        "actor": "Cyrus",
+        "action": "captured",
+        "action_type": "Conquest",
+        "polarity": "positive",
+        "epistemic_status": "asserted",
+        "evidence": "Cyrus captured the fortress",
+        "roles": [
+          {
+            "label": "Conqueror",
+            "evidence": "captured the fortress",
+            "rationale": "Military capture",
+            "reviewed": true
+          }
+        ]
+      },
+      {
+        "actor": "Araspes",
+        "action": "spared",
+        "action_type": "Mercy",
+        "polarity": "positive",
+        "epistemic_status": "asserted",
+        "evidence": "Araspes spared the captives",
+        "roles": [
+          {
+            "label": "MercifulProtector",
+            "evidence": "spared the captives",
+            "rationale": "Mercy toward captives",
+            "reviewed": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "D05",
+    "text": "Cyrus listed his ancestry and royal titles.",
+    "source": "Constructed methodological test cases (not a historical source)",
+    "locator": "D05",
+    "source_url": "",
+    "narrated_period": "Unspecified fictional setting",
+    "narrator_period": "Modern constructed exercise",
+    "synthetic": true,
+    "claims": [
+      {
+        "actor": "Cyrus",
+        "action": "listed",
+        "action_type": "DeclaredLineage",
+        "polarity": "positive",
+        "epistemic_status": "asserted",
+        "evidence": "listed his ancestry and royal titles",
+        "roles": [
+          {
+            "label": "DynasticLegitimizer",
+            "evidence": "listed his ancestry and royal titles",
+            "rationale": "Royal lineage presented as a legitimizing signal",
+            "reviewed": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "D06",
+    "text": "According to one account, Cyrus was merciful; another account calls him cruel.",
+    "source": "Constructed methodological test cases (not a historical source)",
+    "locator": "D06",
+    "source_url": "",
+    "narrated_period": "Unspecified fictional setting",
+    "narrator_period": "Modern constructed exercise",
+    "synthetic": true,
+    "claims": [
+      {
+        "actor": "Cyrus",
+        "action": "was merciful",
+        "action_type": "Characterization",
+        "polarity": "positive",
+        "epistemic_status": "disputed",
+        "evidence": "Cyrus was merciful",
+        "roles": [
+          {
+            "label": "MercifulRuler",
+            "evidence": "Cyrus was merciful",
+            "rationale": "An attributed positive portrayal, disputed",
+            "reviewed": false
+          }
+        ]
+      },
+      {
+        "actor": "Cyrus",
+        "action": "calls him cruel",
+        "action_type": "Characterization",
+        "polarity": "positive",
+        "epistemic_status": "disputed",
+        "evidence": "calls him cruel",
+        "roles": [
+          {
+            "label": "CruelRuler",
+            "evidence": "calls him cruel",
+            "rationale": "A conflicting attributed portrayal",
+            "reviewed": false
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "D07",
+    "text": "Cyrus repaired the city walls and sent food to displaced families.",
+    "source": "Constructed methodological test cases (not a historical source)",
+    "locator": "D07",
+    "source_url": "",
+    "narrated_period": "Unspecified fictional setting",
+    "narrator_period": "Modern constructed exercise",
+    "synthetic": true,
+    "claims": [
+      {
+        "actor": "Cyrus",
+        "action": "repaired",
+        "action_type": "Restoration",
+        "polarity": "positive",
+        "epistemic_status": "asserted",
+        "evidence": "repaired the city walls",
+        "roles": [
+          {
+            "label": "Restorer",
+            "evidence": "repaired the city walls",
+            "rationale": "Reconstruction",
+            "reviewed": true
+          }
+        ]
+      },
+      {
+        "actor": "Cyrus",
+        "action": "sent food",
+        "action_type": "Relief",
+        "polarity": "positive",
+        "epistemic_status": "asserted",
+        "evidence": "sent food to displaced families",
+        "roles": [
+          {
+            "label": "ReliefProvider",
+            "evidence": "sent food to displaced families",
+            "rationale": "Aid to displaced families",
+            "reviewed": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "D08",
+    "text": "The army entered Babylon, while Cyrus remained outside.",
+    "source": "Constructed methodological test cases (not a historical source)",
+    "locator": "D08",
+    "source_url": "",
+    "narrated_period": "Unspecified fictional setting",
+    "narrator_period": "Modern constructed exercise",
+    "synthetic": true,
+    "claims": [
+      {
+        "actor": "The army",
+        "action": "entered",
+        "action_type": "Conquest",
+        "polarity": "positive",
+        "epistemic_status": "asserted",
+        "evidence": "The army entered Babylon",
+        "roles": [
+          {
+            "label": "Conqueror",
+            "evidence": "The army entered Babylon",
+            "rationale": "The entry is assigned to the army, not to Cyrus",
+            "reviewed": true
+          }
+        ]
+      },
+      {
+        "actor": "Cyrus",
+        "action": "remained",
+        "action_type": "StayingOutside",
+        "polarity": "positive",
+        "epistemic_status": "asserted",
+        "evidence": "Cyrus remained outside",
+        "roles": []
+      }
+    ]
+  },
+  {
+    "id": "D09",
+    "text": "Cyrus never freed the prisoners, although some writers said he did.",
+    "source": "Constructed methodological test cases (not a historical source)",
+    "locator": "D09",
+    "source_url": "",
+    "narrated_period": "Unspecified fictional setting",
+    "narrator_period": "Modern constructed exercise",
+    "synthetic": true,
+    "claims": [
+      {
+        "actor": "Cyrus",
+        "action": "freed",
+        "action_type": "Release",
+        "polarity": "negative",
+        "epistemic_status": "asserted",
+        "evidence": "never freed the prisoners",
+        "roles": []
+      },
+      {
+        "actor": "Cyrus",
+        "action": "freed",
+        "action_type": "Release",
+        "polarity": "positive",
+        "epistemic_status": "reported",
+        "evidence": "some writers said he did",
+        "roles": [
+          {
+            "label": "Liberator",
+            "evidence": "some writers said he did",
+            "rationale": "An attributed contrary statement",
+            "reviewed": false
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "D10",
+    "text": "Cyrus was believed to have conquered the region, but the source offers no evidence.",
+    "source": "Constructed methodological test cases (not a historical source)",
+    "locator": "D10",
+    "source_url": "",
+    "narrated_period": "Unspecified fictional setting",
+    "narrator_period": "Modern constructed exercise",
+    "synthetic": true,
+    "claims": [
+      {
+        "actor": "Cyrus",
+        "action": "conquered",
+        "action_type": "Conquest",
+        "polarity": "positive",
+        "epistemic_status": "reported",
+        "evidence": "believed to have conquered the region",
+        "roles": [
+          {
+            "label": "Conqueror",
+            "evidence": "believed to have conquered the region",
+            "rationale": "Unverified reported conquest",
+            "reviewed": false
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "D11",
+    "text": "Cyrus established new courts and resolved disputes peacefully.",
+    "source": "Constructed methodological test cases (not a historical source)",
+    "locator": "D11",
+    "source_url": "",
+    "narrated_period": "Unspecified fictional setting",
+    "narrator_period": "Modern constructed exercise",
+    "synthetic": true,
+    "claims": [
+      {
+        "actor": "Cyrus",
+        "action": "established",
+        "action_type": "EstablishedInstitutions",
+        "polarity": "positive",
+        "epistemic_status": "asserted",
+        "evidence": "established new courts",
+        "roles": [
+          {
+            "label": "Lawgiver",
+            "evidence": "established new courts",
+            "rationale": "Creation of judicial institutions",
+            "reviewed": true
+          }
+        ]
+      },
+      {
+        "actor": "Cyrus",
+        "action": "resolved",
+        "action_type": "Mediation",
+        "polarity": "positive",
+        "epistemic_status": "asserted",
+        "evidence": "resolved disputes peacefully",
+        "roles": [
+          {
+            "label": "Mediator",
+            "evidence": "resolved disputes peacefully",
+            "rationale": "Conflict resolution",
+            "reviewed": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "D12",
+    "text": "The text says only that a horse drowned in the river.",
+    "source": "Constructed methodological test cases (not a historical source)",
+    "locator": "D12",
+    "source_url": "",
+    "narrated_period": "Unspecified fictional setting",
+    "narrator_period": "Modern constructed exercise",
+    "synthetic": true,
+    "claims": []
+  }
+]

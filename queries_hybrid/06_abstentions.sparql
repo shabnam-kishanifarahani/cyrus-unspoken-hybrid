@@ -1,0 +1,5 @@
+PREFIX cu: <https://example.org/cyrus-unspoken/>
+SELECT ?text WHERE {
+ ?excerpt a cu:Excerpt ; cu:inDataset ?dataset ; cu:paraphrase ?text .
+ FILTER NOT EXISTS { ?excerpt cu:hasNarrativeClaim ?claim . }
+} ORDER BY ?text

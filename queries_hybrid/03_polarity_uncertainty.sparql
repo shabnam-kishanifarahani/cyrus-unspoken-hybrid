@@ -1,0 +1,12 @@
+PREFIX cu: <https://example.org/cyrus-unspoken/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT ?text ?agentLabel ?polarityLabel ?epistemicLabel ?actionType
+WHERE {
+ ?excerpt cu:hasNarrativeClaim ?claim ; cu:paraphrase ?text .
+ ?claim cu:claimAgent ?agent ; cu:claimPolarity ?polarity ; cu:claimStatus ?status ; cu:claimAction ?action .
+ ?agent rdfs:label ?agentLabel .
+ ?polarity rdfs:label ?polarityLabel .
+ ?status rdfs:label ?epistemicLabel .
+ ?action cu:actionCategory ?actionType .
+ FILTER(?polarity = cu:Negative || ?status != cu:Asserted)
+} ORDER BY ?text

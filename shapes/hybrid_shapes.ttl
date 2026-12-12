@@ -1,0 +1,33 @@
+@prefix cu: <https://example.org/cyrus-unspoken/> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+cu:ApprovedDepictionShape a sh:NodeShape ; sh:targetClass cu:Depiction ;
+ sh:property [ sh:path cu:hasEvidence ; sh:class cu:Excerpt ; sh:minCount 1 ; sh:maxCount 1 ],
+ [ sh:path cu:hasSubject ; sh:class cu:Agent ; sh:minCount 1 ; sh:maxCount 1 ],
+ [ sh:path cu:portraysAs ; sh:class cu:TacitRole ; sh:minCount 1 ; sh:maxCount 1 ],
+ [ sh:path cu:triggeredBy ; sh:class cu:Action ; sh:minCount 1 ; sh:maxCount 1 ],
+ [ sh:path cu:derivedBy ; sh:class cu:Rule ; sh:minCount 1 ; sh:maxCount 1 ] .
+
+cu:NewApprovedDepictionShape a sh:NodeShape ;
+ sh:targetSubjectsOf cu:derivedFromClaim ;
+ sh:property [ sh:path cu:derivedFromClaim ; sh:class cu:NarrativeClaim ; sh:minCount 1 ; sh:maxCount 1 ],
+ [ sh:path cu:hasEvidenceSpan ; sh:class cu:EvidenceSpan ; sh:minCount 1 ; sh:maxCount 1 ],
+ [ sh:path cu:hasReviewStatus ; sh:hasValue cu:Approved ] .
+
+cu:NarrativeClaimShape a sh:NodeShape ; sh:targetClass cu:NarrativeClaim ;
+ sh:property [ sh:path cu:claimAgent ; sh:class cu:Agent ; sh:minCount 1 ; sh:maxCount 1 ],
+ [ sh:path cu:claimAction ; sh:class cu:Action ; sh:minCount 1 ; sh:maxCount 1 ],
+ [ sh:path cu:claimEvidence ; sh:class cu:EvidenceSpan ; sh:minCount 1 ; sh:maxCount 1 ],
+ [ sh:path cu:claimPolarity ; sh:in (cu:Positive cu:Negative) ; sh:minCount 1 ; sh:maxCount 1 ],
+ [ sh:path cu:claimStatus ; sh:in (cu:Asserted cu:Reported cu:Uncertain cu:Disputed) ; sh:minCount 1 ; sh:maxCount 1 ] .
+
+cu:AIProposalShape a sh:NodeShape ; sh:targetClass cu:AIProposal ;
+ sh:property [ sh:path cu:proposalForClaim ; sh:class cu:NarrativeClaim ; sh:minCount 1 ; sh:maxCount 1 ],
+ [ sh:path cu:proposedRole ; sh:class cu:TacitRole ; sh:minCount 1 ; sh:maxCount 1 ],
+ [ sh:path cu:proposalEvidence ; sh:class cu:EvidenceSpan ; sh:minCount 1 ; sh:maxCount 1 ],
+ [ sh:path cu:hasReviewStatus ; sh:hasValue cu:Pending ] .
+
+cu:EvidenceSpanShape a sh:NodeShape ; sh:targetClass cu:EvidenceSpan ;
+ sh:property [ sh:path cu:spanText ; sh:datatype xsd:string ; sh:minCount 1 ; sh:maxCount 1 ],
+ [ sh:path cu:evidenceInExcerpt ; sh:class cu:Excerpt ; sh:minCount 1 ; sh:maxCount 1 ] .

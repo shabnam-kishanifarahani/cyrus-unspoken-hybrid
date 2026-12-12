@@ -1,0 +1,577 @@
+@prefix cu: <https://example.org/cyrus-unspoken/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+cu:Conqueror a cu:TacitRole .
+
+cu:IdealRuler a cu:TacitRole .
+
+cu:Restorer a cu:TacitRole .
+
+cu:hybrid_excerpt_D12_cbd28464 a cu:Excerpt ;
+    cu:fromSource cu:hybrid_source_synthetic_demo_ebdc2ffc ;
+    cu:hasHistoricalContext cu:hybrid_historical_D12_cbd28464 ;
+    cu:inDataset cu:demo_synthetic_dataset ;
+    cu:isSynthetic true ;
+    cu:paraphrase "The text says only that a horse drowned in the river." ;
+    cu:sourceLocator "D12" .
+
+cu:hybrid_role_CruelRuler_f94f1b32 a cu:TacitRole ;
+    rdfs:label "CruelRuler" .
+
+cu:hybrid_role_DynasticLegitimizer_25d0b02f a cu:TacitRole ;
+    rdfs:label "DynasticLegitimizer" .
+
+cu:hybrid_role_Lawgiver_6706fa51 a cu:TacitRole ;
+    rdfs:label "Lawgiver" .
+
+cu:hybrid_role_Liberator_febbd615 a cu:TacitRole ;
+    rdfs:label "Liberator" .
+
+cu:hybrid_role_Mediator_2301623d a cu:TacitRole ;
+    rdfs:label "Mediator" .
+
+cu:hybrid_role_MercifulProtector_fa890190 a cu:TacitRole ;
+    rdfs:label "MercifulProtector" .
+
+cu:hybrid_role_MercifulRuler_bf8a8235 a cu:TacitRole ;
+    rdfs:label "MercifulRuler" .
+
+cu:hybrid_role_ReliefProvider_2476ce3f a cu:TacitRole ;
+    rdfs:label "ReliefProvider" .
+
+cu:hybrid_span_role_D01_b627b6c8_0_0 a cu:EvidenceSpan ;
+    cu:evidenceInExcerpt cu:hybrid_excerpt_D01_b627b6c8 ;
+    cu:spanText "restored the damaged shrine" .
+
+cu:hybrid_span_role_D01_b627b6c8_1_0 a cu:EvidenceSpan ;
+    cu:evidenceInExcerpt cu:hybrid_excerpt_D01_b627b6c8 ;
+    cu:spanText "rewarded its workers" .
+
+cu:hybrid_span_role_D03_d55b52a5_0_0 a cu:EvidenceSpan ;
+    cu:evidenceInExcerpt cu:hybrid_excerpt_D03_d55b52a5 ;
+    cu:spanText "may have repaired the temple" .
+
+cu:hybrid_span_role_D04_1dafca8e_0_0 a cu:EvidenceSpan ;
+    cu:evidenceInExcerpt cu:hybrid_excerpt_D04_1dafca8e ;
+    cu:spanText "captured the fortress" .
+
+cu:hybrid_span_role_D04_1dafca8e_1_0 a cu:EvidenceSpan ;
+    cu:evidenceInExcerpt cu:hybrid_excerpt_D04_1dafca8e ;
+    cu:spanText "spared the captives" .
+
+cu:hybrid_span_role_D05_1a2e7dcc_0_0 a cu:EvidenceSpan ;
+    cu:evidenceInExcerpt cu:hybrid_excerpt_D05_1a2e7dcc ;
+    cu:spanText "listed his ancestry and royal titles" .
+
+cu:hybrid_span_role_D06_5ebca0cc_0_0 a cu:EvidenceSpan ;
+    cu:evidenceInExcerpt cu:hybrid_excerpt_D06_5ebca0cc ;
+    cu:spanText "Cyrus was merciful" .
+
+cu:hybrid_span_role_D06_5ebca0cc_1_0 a cu:EvidenceSpan ;
+    cu:evidenceInExcerpt cu:hybrid_excerpt_D06_5ebca0cc ;
+    cu:spanText "calls him cruel" .
+
+cu:hybrid_span_role_D07_d0af77a7_0_0 a cu:EvidenceSpan ;
+    cu:evidenceInExcerpt cu:hybrid_excerpt_D07_d0af77a7 ;
+    cu:spanText "repaired the city walls" .
+
+cu:hybrid_span_role_D07_d0af77a7_1_0 a cu:EvidenceSpan ;
+    cu:evidenceInExcerpt cu:hybrid_excerpt_D07_d0af77a7 ;
+    cu:spanText "sent food to displaced families" .
+
+cu:hybrid_span_role_D08_d247fc65_0_0 a cu:EvidenceSpan ;
+    cu:evidenceInExcerpt cu:hybrid_excerpt_D08_d247fc65 ;
+    cu:spanText "The army entered Babylon" .
+
+cu:hybrid_span_role_D09_3f375487_1_0 a cu:EvidenceSpan ;
+    cu:evidenceInExcerpt cu:hybrid_excerpt_D09_3f375487 ;
+    cu:spanText "some writers said he did" .
+
+cu:hybrid_span_role_D10_f0dd3c3a_0_0 a cu:EvidenceSpan ;
+    cu:evidenceInExcerpt cu:hybrid_excerpt_D10_f0dd3c3a ;
+    cu:spanText "believed to have conquered the region" .
+
+cu:hybrid_span_role_D11_2aecefe6_0_0 a cu:EvidenceSpan ;
+    cu:evidenceInExcerpt cu:hybrid_excerpt_D11_2aecefe6 ;
+    cu:spanText "established new courts" .
+
+cu:hybrid_span_role_D11_2aecefe6_1_0 a cu:EvidenceSpan ;
+    cu:evidenceInExcerpt cu:hybrid_excerpt_D11_2aecefe6 ;
+    cu:spanText "resolved disputes peacefully" .
+
+cu:hybrid_claim_D01_b627b6c8_0 a cu:NarrativeClaim ;
+    cu:claimAction cu:hybrid_action_D01_b627b6c8_0 ;
+    cu:claimAgent cu:Cyrus ;
+    cu:claimEvidence cu:hybrid_span_D01_b627b6c8_0 ;
+    cu:claimPolarity cu:Positive ;
+    cu:claimStatus cu:Asserted .
+
+cu:hybrid_claim_D01_b627b6c8_1 a cu:NarrativeClaim ;
+    cu:claimAction cu:hybrid_action_D01_b627b6c8_1 ;
+    cu:claimAgent cu:Cyrus ;
+    cu:claimEvidence cu:hybrid_span_D01_b627b6c8_1 ;
+    cu:claimPolarity cu:Positive ;
+    cu:claimStatus cu:Asserted .
+
+cu:hybrid_claim_D02_4b885e0a_0 a cu:NarrativeClaim ;
+    cu:claimAction cu:hybrid_action_D02_4b885e0a_0 ;
+    cu:claimAgent cu:Cyrus ;
+    cu:claimEvidence cu:hybrid_span_D02_4b885e0a_0 ;
+    cu:claimPolarity cu:Negative ;
+    cu:claimStatus cu:Asserted .
+
+cu:hybrid_claim_D03_d55b52a5_0 a cu:NarrativeClaim ;
+    cu:claimAction cu:hybrid_action_D03_d55b52a5_0 ;
+    cu:claimAgent cu:Cyrus ;
+    cu:claimEvidence cu:hybrid_span_D03_d55b52a5_0 ;
+    cu:claimPolarity cu:Positive ;
+    cu:claimStatus cu:Uncertain .
+
+cu:hybrid_claim_D04_1dafca8e_0 a cu:NarrativeClaim ;
+    cu:claimAction cu:hybrid_action_D04_1dafca8e_0 ;
+    cu:claimAgent cu:Cyrus ;
+    cu:claimEvidence cu:hybrid_span_D04_1dafca8e_0 ;
+    cu:claimPolarity cu:Positive ;
+    cu:claimStatus cu:Asserted .
+
+cu:hybrid_claim_D04_1dafca8e_1 a cu:NarrativeClaim ;
+    cu:claimAction cu:hybrid_action_D04_1dafca8e_1 ;
+    cu:claimAgent cu:hybrid_actor_Araspes_e5ec7fc0 ;
+    cu:claimEvidence cu:hybrid_span_D04_1dafca8e_1 ;
+    cu:claimPolarity cu:Positive ;
+    cu:claimStatus cu:Asserted .
+
+cu:hybrid_claim_D05_1a2e7dcc_0 a cu:NarrativeClaim ;
+    cu:claimAction cu:hybrid_action_D05_1a2e7dcc_0 ;
+    cu:claimAgent cu:Cyrus ;
+    cu:claimEvidence cu:hybrid_span_D05_1a2e7dcc_0 ;
+    cu:claimPolarity cu:Positive ;
+    cu:claimStatus cu:Asserted .
+
+cu:hybrid_claim_D06_5ebca0cc_0 a cu:NarrativeClaim ;
+    cu:claimAction cu:hybrid_action_D06_5ebca0cc_0 ;
+    cu:claimAgent cu:Cyrus ;
+    cu:claimEvidence cu:hybrid_span_D06_5ebca0cc_0 ;
+    cu:claimPolarity cu:Positive ;
+    cu:claimStatus cu:Disputed .
+
+cu:hybrid_claim_D06_5ebca0cc_1 a cu:NarrativeClaim ;
+    cu:claimAction cu:hybrid_action_D06_5ebca0cc_1 ;
+    cu:claimAgent cu:Cyrus ;
+    cu:claimEvidence cu:hybrid_span_D06_5ebca0cc_1 ;
+    cu:claimPolarity cu:Positive ;
+    cu:claimStatus cu:Disputed .
+
+cu:hybrid_claim_D07_d0af77a7_0 a cu:NarrativeClaim ;
+    cu:claimAction cu:hybrid_action_D07_d0af77a7_0 ;
+    cu:claimAgent cu:Cyrus ;
+    cu:claimEvidence cu:hybrid_span_D07_d0af77a7_0 ;
+    cu:claimPolarity cu:Positive ;
+    cu:claimStatus cu:Asserted .
+
+cu:hybrid_claim_D07_d0af77a7_1 a cu:NarrativeClaim ;
+    cu:claimAction cu:hybrid_action_D07_d0af77a7_1 ;
+    cu:claimAgent cu:Cyrus ;
+    cu:claimEvidence cu:hybrid_span_D07_d0af77a7_1 ;
+    cu:claimPolarity cu:Positive ;
+    cu:claimStatus cu:Asserted .
+
+cu:hybrid_claim_D08_d247fc65_0 a cu:NarrativeClaim ;
+    cu:claimAction cu:hybrid_action_D08_d247fc65_0 ;
+    cu:claimAgent cu:hybrid_actor_The_army_8968d125 ;
+    cu:claimEvidence cu:hybrid_span_D08_d247fc65_0 ;
+    cu:claimPolarity cu:Positive ;
+    cu:claimStatus cu:Asserted .
+
+cu:hybrid_claim_D08_d247fc65_1 a cu:NarrativeClaim ;
+    cu:claimAction cu:hybrid_action_D08_d247fc65_1 ;
+    cu:claimAgent cu:Cyrus ;
+    cu:claimEvidence cu:hybrid_span_D08_d247fc65_1 ;
+    cu:claimPolarity cu:Positive ;
+    cu:claimStatus cu:Asserted .
+
+cu:hybrid_claim_D09_3f375487_0 a cu:NarrativeClaim ;
+    cu:claimAction cu:hybrid_action_D09_3f375487_0 ;
+    cu:claimAgent cu:Cyrus ;
+    cu:claimEvidence cu:hybrid_span_D09_3f375487_0 ;
+    cu:claimPolarity cu:Negative ;
+    cu:claimStatus cu:Asserted .
+
+cu:hybrid_claim_D09_3f375487_1 a cu:NarrativeClaim ;
+    cu:claimAction cu:hybrid_action_D09_3f375487_1 ;
+    cu:claimAgent cu:Cyrus ;
+    cu:claimEvidence cu:hybrid_span_D09_3f375487_1 ;
+    cu:claimPolarity cu:Positive ;
+    cu:claimStatus cu:Reported .
+
+cu:hybrid_claim_D10_f0dd3c3a_0 a cu:NarrativeClaim ;
+    cu:claimAction cu:hybrid_action_D10_f0dd3c3a_0 ;
+    cu:claimAgent cu:Cyrus ;
+    cu:claimEvidence cu:hybrid_span_D10_f0dd3c3a_0 ;
+    cu:claimPolarity cu:Positive ;
+    cu:claimStatus cu:Reported .
+
+cu:hybrid_claim_D11_2aecefe6_0 a cu:NarrativeClaim ;
+    cu:claimAction cu:hybrid_action_D11_2aecefe6_0 ;
+    cu:claimAgent cu:Cyrus ;
+    cu:claimEvidence cu:hybrid_span_D11_2aecefe6_0 ;
+    cu:claimPolarity cu:Positive ;
+    cu:claimStatus cu:Asserted .
+
+cu:hybrid_claim_D11_2aecefe6_1 a cu:NarrativeClaim ;
+    cu:claimAction cu:hybrid_action_D11_2aecefe6_1 ;
+    cu:claimAgent cu:Cyrus ;
+    cu:claimEvidence cu:hybrid_span_D11_2aecefe6_1 ;
+    cu:claimPolarity cu:Positive ;
+    cu:claimStatus cu:Asserted .
+
+cu:hybrid_excerpt_D02_4b885e0a a cu:Excerpt ;
+    cu:depictsAction cu:hybrid_action_D02_4b885e0a_0 ;
+    cu:fromSource cu:hybrid_source_synthetic_demo_ebdc2ffc ;
+    cu:hasHistoricalContext cu:hybrid_historical_D02_4b885e0a ;
+    cu:hasNarrativeClaim cu:hybrid_claim_D02_4b885e0a_0 ;
+    cu:inDataset cu:demo_synthetic_dataset ;
+    cu:isSynthetic true ;
+    cu:paraphrase "Cyrus did not rebuild the sanctuary." ;
+    cu:sourceLocator "D02" .
+
+cu:hybrid_historical_D01_b627b6c8 a cu:HistoricalContext ;
+    cu:narratedPeriod "Unspecified fictional setting" .
+
+cu:hybrid_historical_D02_4b885e0a a cu:HistoricalContext ;
+    cu:narratedPeriod "Unspecified fictional setting" .
+
+cu:hybrid_historical_D03_d55b52a5 a cu:HistoricalContext ;
+    cu:narratedPeriod "Unspecified fictional setting" .
+
+cu:hybrid_historical_D04_1dafca8e a cu:HistoricalContext ;
+    cu:narratedPeriod "Unspecified fictional setting" .
+
+cu:hybrid_historical_D05_1a2e7dcc a cu:HistoricalContext ;
+    cu:narratedPeriod "Unspecified fictional setting" .
+
+cu:hybrid_historical_D06_5ebca0cc a cu:HistoricalContext ;
+    cu:narratedPeriod "Unspecified fictional setting" .
+
+cu:hybrid_historical_D07_d0af77a7 a cu:HistoricalContext ;
+    cu:narratedPeriod "Unspecified fictional setting" .
+
+cu:hybrid_historical_D08_d247fc65 a cu:HistoricalContext ;
+    cu:narratedPeriod "Unspecified fictional setting" .
+
+cu:hybrid_historical_D09_3f375487 a cu:HistoricalContext ;
+    cu:narratedPeriod "Unspecified fictional setting" .
+
+cu:hybrid_historical_D10_f0dd3c3a a cu:HistoricalContext ;
+    cu:narratedPeriod "Unspecified fictional setting" .
+
+cu:hybrid_historical_D11_2aecefe6 a cu:HistoricalContext ;
+    cu:narratedPeriod "Unspecified fictional setting" .
+
+cu:hybrid_historical_D12_cbd28464 a cu:HistoricalContext ;
+    cu:narratedPeriod "Unspecified fictional setting" .
+
+cu:hybrid_narrator_synthetic_demo_ebdc2ffc a cu:NarratorContext ;
+    cu:narratorPeriod "Modern constructed exercise" ;
+    cu:narratorViewpoint "Designed to test extraction limitations" .
+
+cu:hybrid_span_D01_b627b6c8_0 a cu:EvidenceSpan ;
+    cu:evidenceInExcerpt cu:hybrid_excerpt_D01_b627b6c8 ;
+    cu:spanText "restored the damaged shrine" .
+
+cu:hybrid_span_D01_b627b6c8_1 a cu:EvidenceSpan ;
+    cu:evidenceInExcerpt cu:hybrid_excerpt_D01_b627b6c8 ;
+    cu:spanText "rewarded its workers" .
+
+cu:hybrid_span_D02_4b885e0a_0 a cu:EvidenceSpan ;
+    cu:evidenceInExcerpt cu:hybrid_excerpt_D02_4b885e0a ;
+    cu:spanText "did not rebuild the sanctuary" .
+
+cu:hybrid_span_D03_d55b52a5_0 a cu:EvidenceSpan ;
+    cu:evidenceInExcerpt cu:hybrid_excerpt_D03_d55b52a5 ;
+    cu:spanText "may have repaired the temple" .
+
+cu:hybrid_span_D04_1dafca8e_0 a cu:EvidenceSpan ;
+    cu:evidenceInExcerpt cu:hybrid_excerpt_D04_1dafca8e ;
+    cu:spanText "Cyrus captured the fortress" .
+
+cu:hybrid_span_D04_1dafca8e_1 a cu:EvidenceSpan ;
+    cu:evidenceInExcerpt cu:hybrid_excerpt_D04_1dafca8e ;
+    cu:spanText "Araspes spared the captives" .
+
+cu:hybrid_span_D05_1a2e7dcc_0 a cu:EvidenceSpan ;
+    cu:evidenceInExcerpt cu:hybrid_excerpt_D05_1a2e7dcc ;
+    cu:spanText "listed his ancestry and royal titles" .
+
+cu:hybrid_span_D06_5ebca0cc_0 a cu:EvidenceSpan ;
+    cu:evidenceInExcerpt cu:hybrid_excerpt_D06_5ebca0cc ;
+    cu:spanText "Cyrus was merciful" .
+
+cu:hybrid_span_D06_5ebca0cc_1 a cu:EvidenceSpan ;
+    cu:evidenceInExcerpt cu:hybrid_excerpt_D06_5ebca0cc ;
+    cu:spanText "calls him cruel" .
+
+cu:hybrid_span_D07_d0af77a7_0 a cu:EvidenceSpan ;
+    cu:evidenceInExcerpt cu:hybrid_excerpt_D07_d0af77a7 ;
+    cu:spanText "repaired the city walls" .
+
+cu:hybrid_span_D07_d0af77a7_1 a cu:EvidenceSpan ;
+    cu:evidenceInExcerpt cu:hybrid_excerpt_D07_d0af77a7 ;
+    cu:spanText "sent food to displaced families" .
+
+cu:hybrid_span_D08_d247fc65_0 a cu:EvidenceSpan ;
+    cu:evidenceInExcerpt cu:hybrid_excerpt_D08_d247fc65 ;
+    cu:spanText "The army entered Babylon" .
+
+cu:hybrid_span_D08_d247fc65_1 a cu:EvidenceSpan ;
+    cu:evidenceInExcerpt cu:hybrid_excerpt_D08_d247fc65 ;
+    cu:spanText "Cyrus remained outside" .
+
+cu:hybrid_span_D09_3f375487_0 a cu:EvidenceSpan ;
+    cu:evidenceInExcerpt cu:hybrid_excerpt_D09_3f375487 ;
+    cu:spanText "never freed the prisoners" .
+
+cu:hybrid_span_D09_3f375487_1 a cu:EvidenceSpan ;
+    cu:evidenceInExcerpt cu:hybrid_excerpt_D09_3f375487 ;
+    cu:spanText "some writers said he did" .
+
+cu:hybrid_span_D10_f0dd3c3a_0 a cu:EvidenceSpan ;
+    cu:evidenceInExcerpt cu:hybrid_excerpt_D10_f0dd3c3a ;
+    cu:spanText "believed to have conquered the region" .
+
+cu:hybrid_span_D11_2aecefe6_0 a cu:EvidenceSpan ;
+    cu:evidenceInExcerpt cu:hybrid_excerpt_D11_2aecefe6 ;
+    cu:spanText "established new courts" .
+
+cu:hybrid_span_D11_2aecefe6_1 a cu:EvidenceSpan ;
+    cu:evidenceInExcerpt cu:hybrid_excerpt_D11_2aecefe6 ;
+    cu:spanText "resolved disputes peacefully" .
+
+cu:hybrid_action_D01_b627b6c8_0 a cu:Action,
+        cu:Restoration ;
+    cu:actionCategory "Restoration" ;
+    cu:actionLabel "restored" ;
+    cu:hasAgent cu:Cyrus .
+
+cu:hybrid_action_D01_b627b6c8_1 a cu:Action ;
+    cu:actionCategory "Rewarding" ;
+    cu:actionLabel "rewarded" ;
+    cu:hasAgent cu:Cyrus .
+
+cu:hybrid_action_D02_4b885e0a_0 a cu:Action,
+        cu:Restoration ;
+    cu:actionCategory "Restoration" ;
+    cu:actionLabel "rebuild" ;
+    cu:hasAgent cu:Cyrus .
+
+cu:hybrid_action_D03_d55b52a5_0 a cu:Action,
+        cu:Restoration ;
+    cu:actionCategory "Restoration" ;
+    cu:actionLabel "repaired" ;
+    cu:hasAgent cu:Cyrus .
+
+cu:hybrid_action_D04_1dafca8e_0 a cu:Action,
+        cu:Conquest ;
+    cu:actionCategory "Conquest" ;
+    cu:actionLabel "captured" ;
+    cu:hasAgent cu:Cyrus .
+
+cu:hybrid_action_D04_1dafca8e_1 a cu:Action ;
+    cu:actionCategory "Mercy" ;
+    cu:actionLabel "spared" ;
+    cu:hasAgent cu:hybrid_actor_Araspes_e5ec7fc0 .
+
+cu:hybrid_action_D05_1a2e7dcc_0 a cu:Action ;
+    cu:actionCategory "DeclaredLineage" ;
+    cu:actionLabel "listed" ;
+    cu:hasAgent cu:Cyrus .
+
+cu:hybrid_action_D06_5ebca0cc_0 a cu:Action ;
+    cu:actionCategory "Characterization" ;
+    cu:actionLabel "was merciful" ;
+    cu:hasAgent cu:Cyrus .
+
+cu:hybrid_action_D06_5ebca0cc_1 a cu:Action ;
+    cu:actionCategory "Characterization" ;
+    cu:actionLabel "calls him cruel" ;
+    cu:hasAgent cu:Cyrus .
+
+cu:hybrid_action_D07_d0af77a7_0 a cu:Action,
+        cu:Restoration ;
+    cu:actionCategory "Restoration" ;
+    cu:actionLabel "repaired" ;
+    cu:hasAgent cu:Cyrus .
+
+cu:hybrid_action_D07_d0af77a7_1 a cu:Action ;
+    cu:actionCategory "Relief" ;
+    cu:actionLabel "sent food" ;
+    cu:hasAgent cu:Cyrus .
+
+cu:hybrid_action_D08_d247fc65_0 a cu:Action,
+        cu:Conquest ;
+    cu:actionCategory "Conquest" ;
+    cu:actionLabel "entered" ;
+    cu:hasAgent cu:hybrid_actor_The_army_8968d125 .
+
+cu:hybrid_action_D08_d247fc65_1 a cu:Action ;
+    cu:actionCategory "StayingOutside" ;
+    cu:actionLabel "remained" ;
+    cu:hasAgent cu:Cyrus .
+
+cu:hybrid_action_D09_3f375487_0 a cu:Action ;
+    cu:actionCategory "Release" ;
+    cu:actionLabel "freed" ;
+    cu:hasAgent cu:Cyrus .
+
+cu:hybrid_action_D09_3f375487_1 a cu:Action ;
+    cu:actionCategory "Release" ;
+    cu:actionLabel "freed" ;
+    cu:hasAgent cu:Cyrus .
+
+cu:hybrid_action_D10_f0dd3c3a_0 a cu:Action,
+        cu:Conquest ;
+    cu:actionCategory "Conquest" ;
+    cu:actionLabel "conquered" ;
+    cu:hasAgent cu:Cyrus .
+
+cu:hybrid_action_D11_2aecefe6_0 a cu:Action ;
+    cu:actionCategory "EstablishedInstitutions" ;
+    cu:actionLabel "established" ;
+    cu:hasAgent cu:Cyrus .
+
+cu:hybrid_action_D11_2aecefe6_1 a cu:Action ;
+    cu:actionCategory "Mediation" ;
+    cu:actionLabel "resolved" ;
+    cu:hasAgent cu:Cyrus .
+
+cu:hybrid_actor_Araspes_e5ec7fc0 a cu:Person ;
+    rdfs:label "Araspes" .
+
+cu:hybrid_actor_The_army_8968d125 a cu:CollectiveAgent ;
+    rdfs:label "The army" .
+
+cu:hybrid_excerpt_D03_d55b52a5 a cu:Excerpt ;
+    cu:depictsAction cu:hybrid_action_D03_d55b52a5_0 ;
+    cu:fromSource cu:hybrid_source_synthetic_demo_ebdc2ffc ;
+    cu:hasHistoricalContext cu:hybrid_historical_D03_d55b52a5 ;
+    cu:hasNarrativeClaim cu:hybrid_claim_D03_d55b52a5_0 ;
+    cu:inDataset cu:demo_synthetic_dataset ;
+    cu:isSynthetic true ;
+    cu:paraphrase "Some chroniclers claimed that Cyrus may have repaired the temple." ;
+    cu:sourceLocator "D03" .
+
+cu:hybrid_excerpt_D05_1a2e7dcc a cu:Excerpt ;
+    cu:depictsAction cu:hybrid_action_D05_1a2e7dcc_0 ;
+    cu:fromSource cu:hybrid_source_synthetic_demo_ebdc2ffc ;
+    cu:hasHistoricalContext cu:hybrid_historical_D05_1a2e7dcc ;
+    cu:hasNarrativeClaim cu:hybrid_claim_D05_1a2e7dcc_0 ;
+    cu:inDataset cu:demo_synthetic_dataset ;
+    cu:isSynthetic true ;
+    cu:paraphrase "Cyrus listed his ancestry and royal titles." ;
+    cu:sourceLocator "D05" .
+
+cu:hybrid_excerpt_D10_f0dd3c3a a cu:Excerpt ;
+    cu:depictsAction cu:hybrid_action_D10_f0dd3c3a_0 ;
+    cu:fromSource cu:hybrid_source_synthetic_demo_ebdc2ffc ;
+    cu:hasHistoricalContext cu:hybrid_historical_D10_f0dd3c3a ;
+    cu:hasNarrativeClaim cu:hybrid_claim_D10_f0dd3c3a_0 ;
+    cu:inDataset cu:demo_synthetic_dataset ;
+    cu:isSynthetic true ;
+    cu:paraphrase "Cyrus was believed to have conquered the region, but the source offers no evidence." ;
+    cu:sourceLocator "D10" .
+
+cu:hybrid_excerpt_D08_d247fc65 a cu:Excerpt ;
+    cu:depictsAction cu:hybrid_action_D08_d247fc65_0,
+        cu:hybrid_action_D08_d247fc65_1 ;
+    cu:fromSource cu:hybrid_source_synthetic_demo_ebdc2ffc ;
+    cu:hasHistoricalContext cu:hybrid_historical_D08_d247fc65 ;
+    cu:hasNarrativeClaim cu:hybrid_claim_D08_d247fc65_0,
+        cu:hybrid_claim_D08_d247fc65_1 ;
+    cu:inDataset cu:demo_synthetic_dataset ;
+    cu:isSynthetic true ;
+    cu:paraphrase "The army entered Babylon, while Cyrus remained outside." ;
+    cu:sourceLocator "D08" .
+
+cu:hybrid_excerpt_D09_3f375487 a cu:Excerpt ;
+    cu:depictsAction cu:hybrid_action_D09_3f375487_0,
+        cu:hybrid_action_D09_3f375487_1 ;
+    cu:fromSource cu:hybrid_source_synthetic_demo_ebdc2ffc ;
+    cu:hasHistoricalContext cu:hybrid_historical_D09_3f375487 ;
+    cu:hasNarrativeClaim cu:hybrid_claim_D09_3f375487_0,
+        cu:hybrid_claim_D09_3f375487_1 ;
+    cu:inDataset cu:demo_synthetic_dataset ;
+    cu:isSynthetic true ;
+    cu:paraphrase "Cyrus never freed the prisoners, although some writers said he did." ;
+    cu:sourceLocator "D09" .
+
+cu:hybrid_excerpt_D01_b627b6c8 a cu:Excerpt ;
+    cu:depictsAction cu:hybrid_action_D01_b627b6c8_0,
+        cu:hybrid_action_D01_b627b6c8_1 ;
+    cu:fromSource cu:hybrid_source_synthetic_demo_ebdc2ffc ;
+    cu:hasHistoricalContext cu:hybrid_historical_D01_b627b6c8 ;
+    cu:hasNarrativeClaim cu:hybrid_claim_D01_b627b6c8_0,
+        cu:hybrid_claim_D01_b627b6c8_1 ;
+    cu:inDataset cu:demo_synthetic_dataset ;
+    cu:isSynthetic true ;
+    cu:paraphrase "Cyrus restored the damaged shrine and rewarded its workers." ;
+    cu:sourceLocator "D01" .
+
+cu:hybrid_excerpt_D04_1dafca8e a cu:Excerpt ;
+    cu:depictsAction cu:hybrid_action_D04_1dafca8e_0,
+        cu:hybrid_action_D04_1dafca8e_1 ;
+    cu:fromSource cu:hybrid_source_synthetic_demo_ebdc2ffc ;
+    cu:hasHistoricalContext cu:hybrid_historical_D04_1dafca8e ;
+    cu:hasNarrativeClaim cu:hybrid_claim_D04_1dafca8e_0,
+        cu:hybrid_claim_D04_1dafca8e_1 ;
+    cu:inDataset cu:demo_synthetic_dataset ;
+    cu:isSynthetic true ;
+    cu:paraphrase "Cyrus captured the fortress, but Araspes spared the captives." ;
+    cu:sourceLocator "D04" .
+
+cu:hybrid_excerpt_D06_5ebca0cc a cu:Excerpt ;
+    cu:depictsAction cu:hybrid_action_D06_5ebca0cc_0,
+        cu:hybrid_action_D06_5ebca0cc_1 ;
+    cu:fromSource cu:hybrid_source_synthetic_demo_ebdc2ffc ;
+    cu:hasHistoricalContext cu:hybrid_historical_D06_5ebca0cc ;
+    cu:hasNarrativeClaim cu:hybrid_claim_D06_5ebca0cc_0,
+        cu:hybrid_claim_D06_5ebca0cc_1 ;
+    cu:inDataset cu:demo_synthetic_dataset ;
+    cu:isSynthetic true ;
+    cu:paraphrase "According to one account, Cyrus was merciful; another account calls him cruel." ;
+    cu:sourceLocator "D06" .
+
+cu:hybrid_excerpt_D07_d0af77a7 a cu:Excerpt ;
+    cu:depictsAction cu:hybrid_action_D07_d0af77a7_0,
+        cu:hybrid_action_D07_d0af77a7_1 ;
+    cu:fromSource cu:hybrid_source_synthetic_demo_ebdc2ffc ;
+    cu:hasHistoricalContext cu:hybrid_historical_D07_d0af77a7 ;
+    cu:hasNarrativeClaim cu:hybrid_claim_D07_d0af77a7_0,
+        cu:hybrid_claim_D07_d0af77a7_1 ;
+    cu:inDataset cu:demo_synthetic_dataset ;
+    cu:isSynthetic true ;
+    cu:paraphrase "Cyrus repaired the city walls and sent food to displaced families." ;
+    cu:sourceLocator "D07" .
+
+cu:hybrid_excerpt_D11_2aecefe6 a cu:Excerpt ;
+    cu:depictsAction cu:hybrid_action_D11_2aecefe6_0,
+        cu:hybrid_action_D11_2aecefe6_1 ;
+    cu:fromSource cu:hybrid_source_synthetic_demo_ebdc2ffc ;
+    cu:hasHistoricalContext cu:hybrid_historical_D11_2aecefe6 ;
+    cu:hasNarrativeClaim cu:hybrid_claim_D11_2aecefe6_0,
+        cu:hybrid_claim_D11_2aecefe6_1 ;
+    cu:inDataset cu:demo_synthetic_dataset ;
+    cu:isSynthetic true ;
+    cu:paraphrase "Cyrus established new courts and resolved disputes peacefully." ;
+    cu:sourceLocator "D11" .
+
+cu:demo_synthetic_dataset a cu:Dataset ;
+    rdfs:label "Constructed demonstration passages" .
+
+cu:hybrid_source_synthetic_demo_ebdc2ffc a cu:Source ;
+    dcterms:title "Constructed methodological test cases (not a historical source)" ;
+    cu:hasNarratorContext cu:hybrid_narrator_synthetic_demo_ebdc2ffc .
+
+cu:Cyrus a cu:Person .
+

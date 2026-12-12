@@ -1,0 +1,1426 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ns1: <https://example.org/cyrus-unspoken/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+ns1:Rejected a ns1:ReviewStatus ;
+    rdfs:label "Rejected after review"@en .
+
+ns1:actionCategory a owl:DatatypeProperty ;
+    rdfs:domain ns1:Action ;
+    rdfs:range xsd:string .
+
+ns1:actionLabel a owl:DatatypeProperty ;
+    rdfs:domain ns1:Action ;
+    rdfs:range xsd:string .
+
+ns1:affectedEntity a owl:DatatypeProperty ;
+    rdfs:domain ns1:TacitImplication ;
+    rdfs:range xsd:string .
+
+ns1:claimAction a owl:ObjectProperty ;
+    rdfs:domain ns1:NarrativeClaim ;
+    rdfs:range ns1:Action .
+
+ns1:claimAgent a owl:ObjectProperty ;
+    rdfs:domain ns1:NarrativeClaim ;
+    rdfs:range ns1:Agent .
+
+ns1:claimEvidence a owl:ObjectProperty ;
+    rdfs:domain ns1:NarrativeClaim ;
+    rdfs:range ns1:EvidenceSpan .
+
+ns1:claimPolarity a owl:ObjectProperty ;
+    rdfs:domain ns1:NarrativeClaim ;
+    rdfs:range ns1:Polarity .
+
+ns1:claimStatus a owl:ObjectProperty ;
+    rdfs:domain ns1:NarrativeClaim ;
+    rdfs:range ns1:EpistemicStatus .
+
+ns1:depiction_E01 a ns1:Depiction ;
+    ns1:derivedBy ns1:RuleConquest ;
+    ns1:hasEvidence ns1:excerpt_E01 ;
+    ns1:hasSubject ns1:Cyrus ;
+    ns1:portraysAs ns1:Conqueror ;
+    ns1:triggeredBy ns1:action_E01 .
+
+ns1:depiction_E02 a ns1:Depiction ;
+    ns1:derivedBy ns1:RuleGovernance ;
+    ns1:hasEvidence ns1:excerpt_E02 ;
+    ns1:hasSubject ns1:Cyrus ;
+    ns1:portraysAs ns1:IdealRuler ;
+    ns1:triggeredBy ns1:action_E02 .
+
+ns1:depiction_E03 a ns1:Depiction ;
+    ns1:derivedBy ns1:RuleRestoration ;
+    ns1:hasEvidence ns1:excerpt_E03 ;
+    ns1:hasSubject ns1:Cyrus ;
+    ns1:portraysAs ns1:Restorer ;
+    ns1:triggeredBy ns1:action_E03 .
+
+ns1:depiction_E04 a ns1:Depiction ;
+    ns1:derivedBy ns1:RuleRestoration ;
+    ns1:hasEvidence ns1:excerpt_E04 ;
+    ns1:hasSubject ns1:Cyrus ;
+    ns1:portraysAs ns1:Restorer ;
+    ns1:triggeredBy ns1:action_E04 .
+
+ns1:depiction_E05 a ns1:Depiction ;
+    ns1:derivedBy ns1:RuleConquest ;
+    ns1:hasEvidence ns1:excerpt_E05 ;
+    ns1:hasSubject ns1:Cyrus ;
+    ns1:portraysAs ns1:Conqueror ;
+    ns1:triggeredBy ns1:action_E05 .
+
+ns1:depiction_E06 a ns1:Depiction ;
+    ns1:derivedBy ns1:RuleConquest ;
+    ns1:hasEvidence ns1:excerpt_E06 ;
+    ns1:hasSubject ns1:Cyrus ;
+    ns1:portraysAs ns1:Conqueror ;
+    ns1:triggeredBy ns1:action_E06 .
+
+ns1:depiction_E07 a ns1:Depiction ;
+    ns1:derivedBy ns1:RuleGovernance ;
+    ns1:hasEvidence ns1:excerpt_E07 ;
+    ns1:hasSubject ns1:Cyrus ;
+    ns1:portraysAs ns1:IdealRuler ;
+    ns1:triggeredBy ns1:action_E07 .
+
+ns1:depiction_E08 a ns1:Depiction ;
+    ns1:derivedBy ns1:RuleConquest ;
+    ns1:hasEvidence ns1:excerpt_E08 ;
+    ns1:hasSubject ns1:Cyrus ;
+    ns1:portraysAs ns1:Conqueror ;
+    ns1:triggeredBy ns1:action_E08 .
+
+ns1:depiction_E09 a ns1:Depiction ;
+    ns1:derivedBy ns1:RuleGovernance ;
+    ns1:hasEvidence ns1:excerpt_E09 ;
+    ns1:hasSubject ns1:Cyrus ;
+    ns1:portraysAs ns1:IdealRuler ;
+    ns1:triggeredBy ns1:action_E09 .
+
+ns1:depiction_E10 a ns1:Depiction ;
+    ns1:derivedBy ns1:RuleGovernance ;
+    ns1:hasEvidence ns1:excerpt_E10 ;
+    ns1:hasSubject ns1:Cyrus ;
+    ns1:portraysAs ns1:IdealRuler ;
+    ns1:triggeredBy ns1:action_E10 .
+
+ns1:depiction_E11 a ns1:Depiction ;
+    ns1:derivedBy ns1:RuleGovernance ;
+    ns1:hasEvidence ns1:excerpt_E11 ;
+    ns1:hasSubject ns1:Cyrus ;
+    ns1:portraysAs ns1:IdealRuler ;
+    ns1:triggeredBy ns1:action_E11 .
+
+ns1:depiction_E12 a ns1:Depiction ;
+    ns1:derivedBy ns1:RuleGovernance ;
+    ns1:hasEvidence ns1:excerpt_E12 ;
+    ns1:hasSubject ns1:Cyrus ;
+    ns1:portraysAs ns1:IdealRuler ;
+    ns1:triggeredBy ns1:action_E12 .
+
+ns1:depictsAction a owl:ObjectProperty ;
+    rdfs:domain ns1:Excerpt ;
+    rdfs:range ns1:Action .
+
+ns1:derivedFromClaim a owl:ObjectProperty ;
+    rdfs:domain ns1:Depiction ;
+    rdfs:range ns1:NarrativeClaim .
+
+ns1:evidenceInExcerpt a owl:ObjectProperty ;
+    rdfs:domain ns1:EvidenceSpan ;
+    rdfs:range ns1:Excerpt .
+
+ns1:excerpt_E13 a ns1:Excerpt ;
+    dcterms:source <https://www.livius.org/sources/content/cyrus-cylinder/cyrus-cylinder-translation/> ;
+    ns1:fromSource ns1:source_cylinder ;
+    ns1:hasHistoricalContext ns1:historical_context_E13 ;
+    ns1:paraphrase "Cyrus lists royal titles and his ancestry." ;
+    ns1:sourceLocator "line 20-22" .
+
+ns1:excerpt_E14 a ns1:Excerpt ;
+    dcterms:source <https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Herodotus/1d*.html> ;
+    ns1:fromSource ns1:source_histories ;
+    ns1:hasHistoricalContext ns1:historical_context_E14 ;
+    ns1:paraphrase "Cyrus's white horse drowned in the river Gyndes." ;
+    ns1:sourceLocator "1.189" .
+
+ns1:fromSource a owl:ObjectProperty ;
+    rdfs:domain ns1:Excerpt ;
+    rdfs:range ns1:Source .
+
+ns1:hasAgent a owl:ObjectProperty ;
+    rdfs:domain ns1:Action ;
+    rdfs:range ns1:Agent .
+
+ns1:hasEvidenceSpan a owl:ObjectProperty ;
+    rdfs:domain ns1:Depiction ;
+    rdfs:range ns1:EvidenceSpan .
+
+ns1:hasHistoricalContext a owl:ObjectProperty ;
+    rdfs:domain ns1:Excerpt ;
+    rdfs:range ns1:HistoricalContext .
+
+ns1:hasImplication a owl:ObjectProperty ;
+    rdfs:domain ns1:Excerpt ;
+    rdfs:range ns1:TacitImplication .
+
+ns1:hasNarrativeClaim a owl:ObjectProperty ;
+    rdfs:domain ns1:Excerpt ;
+    rdfs:range ns1:NarrativeClaim .
+
+ns1:hasNarratorContext a owl:ObjectProperty ;
+    rdfs:domain ns1:Source ;
+    rdfs:range ns1:NarratorContext .
+
+ns1:hasReviewStatus a owl:ObjectProperty ;
+    rdfs:range ns1:ReviewStatus .
+
+ns1:hybrid_depiction_D01_b627b6c8_0_0 a ns1:Depiction ;
+    ns1:derivedBy ns1:CuratedReviewRule ;
+    ns1:derivedFromClaim ns1:hybrid_claim_D01_b627b6c8_0 ;
+    ns1:hasEvidence ns1:hybrid_excerpt_D01_b627b6c8 ;
+    ns1:hasEvidenceSpan ns1:hybrid_span_role_D01_b627b6c8_0_0 ;
+    ns1:hasReviewStatus ns1:Approved ;
+    ns1:hasSubject ns1:Cyrus ;
+    ns1:interpretationMethod ns1:CuratedDemoMethod ;
+    ns1:portraysAs ns1:Restorer ;
+    ns1:triggeredBy ns1:hybrid_action_D01_b627b6c8_0 .
+
+ns1:hybrid_depiction_D01_b627b6c8_1_0 a ns1:Depiction ;
+    ns1:derivedBy ns1:CuratedReviewRule ;
+    ns1:derivedFromClaim ns1:hybrid_claim_D01_b627b6c8_1 ;
+    ns1:hasEvidence ns1:hybrid_excerpt_D01_b627b6c8 ;
+    ns1:hasEvidenceSpan ns1:hybrid_span_role_D01_b627b6c8_1_0 ;
+    ns1:hasReviewStatus ns1:Approved ;
+    ns1:hasSubject ns1:Cyrus ;
+    ns1:interpretationMethod ns1:CuratedDemoMethod ;
+    ns1:portraysAs ns1:IdealRuler ;
+    ns1:triggeredBy ns1:hybrid_action_D01_b627b6c8_1 .
+
+ns1:hybrid_depiction_D04_1dafca8e_0_0 a ns1:Depiction ;
+    ns1:derivedBy ns1:CuratedReviewRule ;
+    ns1:derivedFromClaim ns1:hybrid_claim_D04_1dafca8e_0 ;
+    ns1:hasEvidence ns1:hybrid_excerpt_D04_1dafca8e ;
+    ns1:hasEvidenceSpan ns1:hybrid_span_role_D04_1dafca8e_0_0 ;
+    ns1:hasReviewStatus ns1:Approved ;
+    ns1:hasSubject ns1:Cyrus ;
+    ns1:interpretationMethod ns1:CuratedDemoMethod ;
+    ns1:portraysAs ns1:Conqueror ;
+    ns1:triggeredBy ns1:hybrid_action_D04_1dafca8e_0 .
+
+ns1:hybrid_depiction_D04_1dafca8e_1_0 a ns1:Depiction ;
+    ns1:derivedBy ns1:CuratedReviewRule ;
+    ns1:derivedFromClaim ns1:hybrid_claim_D04_1dafca8e_1 ;
+    ns1:hasEvidence ns1:hybrid_excerpt_D04_1dafca8e ;
+    ns1:hasEvidenceSpan ns1:hybrid_span_role_D04_1dafca8e_1_0 ;
+    ns1:hasReviewStatus ns1:Approved ;
+    ns1:hasSubject ns1:hybrid_actor_Araspes_e5ec7fc0 ;
+    ns1:interpretationMethod ns1:CuratedDemoMethod ;
+    ns1:portraysAs ns1:hybrid_role_MercifulProtector_fa890190 ;
+    ns1:triggeredBy ns1:hybrid_action_D04_1dafca8e_1 .
+
+ns1:hybrid_depiction_D05_1a2e7dcc_0_0 a ns1:Depiction ;
+    ns1:derivedBy ns1:CuratedReviewRule ;
+    ns1:derivedFromClaim ns1:hybrid_claim_D05_1a2e7dcc_0 ;
+    ns1:hasEvidence ns1:hybrid_excerpt_D05_1a2e7dcc ;
+    ns1:hasEvidenceSpan ns1:hybrid_span_role_D05_1a2e7dcc_0_0 ;
+    ns1:hasReviewStatus ns1:Approved ;
+    ns1:hasSubject ns1:Cyrus ;
+    ns1:interpretationMethod ns1:CuratedDemoMethod ;
+    ns1:portraysAs ns1:hybrid_role_DynasticLegitimizer_25d0b02f ;
+    ns1:triggeredBy ns1:hybrid_action_D05_1a2e7dcc_0 .
+
+ns1:hybrid_depiction_D07_d0af77a7_0_0 a ns1:Depiction ;
+    ns1:derivedBy ns1:CuratedReviewRule ;
+    ns1:derivedFromClaim ns1:hybrid_claim_D07_d0af77a7_0 ;
+    ns1:hasEvidence ns1:hybrid_excerpt_D07_d0af77a7 ;
+    ns1:hasEvidenceSpan ns1:hybrid_span_role_D07_d0af77a7_0_0 ;
+    ns1:hasReviewStatus ns1:Approved ;
+    ns1:hasSubject ns1:Cyrus ;
+    ns1:interpretationMethod ns1:CuratedDemoMethod ;
+    ns1:portraysAs ns1:Restorer ;
+    ns1:triggeredBy ns1:hybrid_action_D07_d0af77a7_0 .
+
+ns1:hybrid_depiction_D07_d0af77a7_1_0 a ns1:Depiction ;
+    ns1:derivedBy ns1:CuratedReviewRule ;
+    ns1:derivedFromClaim ns1:hybrid_claim_D07_d0af77a7_1 ;
+    ns1:hasEvidence ns1:hybrid_excerpt_D07_d0af77a7 ;
+    ns1:hasEvidenceSpan ns1:hybrid_span_role_D07_d0af77a7_1_0 ;
+    ns1:hasReviewStatus ns1:Approved ;
+    ns1:hasSubject ns1:Cyrus ;
+    ns1:interpretationMethod ns1:CuratedDemoMethod ;
+    ns1:portraysAs ns1:hybrid_role_ReliefProvider_2476ce3f ;
+    ns1:triggeredBy ns1:hybrid_action_D07_d0af77a7_1 .
+
+ns1:hybrid_depiction_D08_d247fc65_0_0 a ns1:Depiction ;
+    ns1:derivedBy ns1:CuratedReviewRule ;
+    ns1:derivedFromClaim ns1:hybrid_claim_D08_d247fc65_0 ;
+    ns1:hasEvidence ns1:hybrid_excerpt_D08_d247fc65 ;
+    ns1:hasEvidenceSpan ns1:hybrid_span_role_D08_d247fc65_0_0 ;
+    ns1:hasReviewStatus ns1:Approved ;
+    ns1:hasSubject ns1:hybrid_actor_The_army_8968d125 ;
+    ns1:interpretationMethod ns1:CuratedDemoMethod ;
+    ns1:portraysAs ns1:Conqueror ;
+    ns1:triggeredBy ns1:hybrid_action_D08_d247fc65_0 .
+
+ns1:hybrid_depiction_D11_2aecefe6_0_0 a ns1:Depiction ;
+    ns1:derivedBy ns1:CuratedReviewRule ;
+    ns1:derivedFromClaim ns1:hybrid_claim_D11_2aecefe6_0 ;
+    ns1:hasEvidence ns1:hybrid_excerpt_D11_2aecefe6 ;
+    ns1:hasEvidenceSpan ns1:hybrid_span_role_D11_2aecefe6_0_0 ;
+    ns1:hasReviewStatus ns1:Approved ;
+    ns1:hasSubject ns1:Cyrus ;
+    ns1:interpretationMethod ns1:CuratedDemoMethod ;
+    ns1:portraysAs ns1:hybrid_role_Lawgiver_6706fa51 ;
+    ns1:triggeredBy ns1:hybrid_action_D11_2aecefe6_0 .
+
+ns1:hybrid_depiction_D11_2aecefe6_1_0 a ns1:Depiction ;
+    ns1:derivedBy ns1:CuratedReviewRule ;
+    ns1:derivedFromClaim ns1:hybrid_claim_D11_2aecefe6_1 ;
+    ns1:hasEvidence ns1:hybrid_excerpt_D11_2aecefe6 ;
+    ns1:hasEvidenceSpan ns1:hybrid_span_role_D11_2aecefe6_1_0 ;
+    ns1:hasReviewStatus ns1:Approved ;
+    ns1:hasSubject ns1:Cyrus ;
+    ns1:interpretationMethod ns1:CuratedDemoMethod ;
+    ns1:portraysAs ns1:hybrid_role_Mediator_2301623d ;
+    ns1:triggeredBy ns1:hybrid_action_D11_2aecefe6_1 .
+
+ns1:hybrid_excerpt_D12_cbd28464 a ns1:Excerpt ;
+    ns1:fromSource ns1:hybrid_source_synthetic_demo_ebdc2ffc ;
+    ns1:hasHistoricalContext ns1:hybrid_historical_D12_cbd28464 ;
+    ns1:inDataset ns1:demo_synthetic_dataset ;
+    ns1:isSynthetic true ;
+    ns1:paraphrase "The text says only that a horse drowned in the river." ;
+    ns1:sourceLocator "D12" .
+
+ns1:hybrid_proposal_D03_d55b52a5_0_0 a ns1:AIProposal ;
+    ns1:hasReviewStatus ns1:Pending ;
+    ns1:interpretationMethod ns1:LLMMethod ;
+    ns1:proposalEvidence ns1:hybrid_span_role_D03_d55b52a5_0_0 ;
+    ns1:proposalExplanation "A possible restoration, not established" ;
+    ns1:proposalForClaim ns1:hybrid_claim_D03_d55b52a5_0 ;
+    ns1:proposedRole ns1:Restorer .
+
+ns1:hybrid_proposal_D06_5ebca0cc_0_0 a ns1:AIProposal ;
+    ns1:hasReviewStatus ns1:Pending ;
+    ns1:interpretationMethod ns1:LLMMethod ;
+    ns1:proposalEvidence ns1:hybrid_span_role_D06_5ebca0cc_0_0 ;
+    ns1:proposalExplanation "An attributed positive portrayal, disputed" ;
+    ns1:proposalForClaim ns1:hybrid_claim_D06_5ebca0cc_0 ;
+    ns1:proposedRole ns1:hybrid_role_MercifulRuler_bf8a8235 .
+
+ns1:hybrid_proposal_D06_5ebca0cc_1_0 a ns1:AIProposal ;
+    ns1:hasReviewStatus ns1:Pending ;
+    ns1:interpretationMethod ns1:LLMMethod ;
+    ns1:proposalEvidence ns1:hybrid_span_role_D06_5ebca0cc_1_0 ;
+    ns1:proposalExplanation "A conflicting attributed portrayal" ;
+    ns1:proposalForClaim ns1:hybrid_claim_D06_5ebca0cc_1 ;
+    ns1:proposedRole ns1:hybrid_role_CruelRuler_f94f1b32 .
+
+ns1:hybrid_proposal_D09_3f375487_1_0 a ns1:AIProposal ;
+    ns1:hasReviewStatus ns1:Pending ;
+    ns1:interpretationMethod ns1:LLMMethod ;
+    ns1:proposalEvidence ns1:hybrid_span_role_D09_3f375487_1_0 ;
+    ns1:proposalExplanation "An attributed contrary statement" ;
+    ns1:proposalForClaim ns1:hybrid_claim_D09_3f375487_1 ;
+    ns1:proposedRole ns1:hybrid_role_Liberator_febbd615 .
+
+ns1:hybrid_proposal_D10_f0dd3c3a_0_0 a ns1:AIProposal ;
+    ns1:hasReviewStatus ns1:Pending ;
+    ns1:interpretationMethod ns1:LLMMethod ;
+    ns1:proposalEvidence ns1:hybrid_span_role_D10_f0dd3c3a_0_0 ;
+    ns1:proposalExplanation "Unverified reported conquest" ;
+    ns1:proposalForClaim ns1:hybrid_claim_D10_f0dd3c3a_0 ;
+    ns1:proposedRole ns1:Conqueror .
+
+ns1:implicationDerivedBy a owl:ObjectProperty ;
+    rdfs:domain ns1:TacitImplication ;
+    rdfs:range ns1:Rule .
+
+ns1:implicationKind a owl:ObjectProperty ;
+    rdfs:domain ns1:TacitImplication ;
+    rdfs:range ns1:ImplicationKind .
+
+ns1:implicationText a owl:DatatypeProperty ;
+    rdfs:domain ns1:TacitImplication ;
+    rdfs:range xsd:string .
+
+ns1:implicationTriggeredBy a owl:ObjectProperty ;
+    rdfs:domain ns1:TacitImplication ;
+    rdfs:range ns1:Action .
+
+ns1:inDataset a owl:ObjectProperty ;
+    rdfs:domain ns1:Excerpt ;
+    rdfs:range ns1:Dataset .
+
+ns1:interpretationMethod a owl:ObjectProperty ;
+    rdfs:range ns1:InterpretationMethod .
+
+ns1:isSynthetic a owl:DatatypeProperty ;
+    rdfs:domain ns1:Excerpt ;
+    rdfs:range xsd:boolean .
+
+ns1:matchedCue a owl:DatatypeProperty ;
+    rdfs:domain ns1:Action ;
+    rdfs:range xsd:string .
+
+ns1:narratedPeriod a owl:DatatypeProperty ;
+    rdfs:domain ns1:HistoricalContext ;
+    rdfs:range xsd:string .
+
+ns1:narratorExpectations a owl:DatatypeProperty ;
+    rdfs:domain ns1:NarratorContext ;
+    rdfs:range xsd:string .
+
+ns1:narratorPeriod a owl:DatatypeProperty ;
+    rdfs:domain ns1:NarratorContext ;
+    rdfs:range xsd:string .
+
+ns1:narratorViewpoint a owl:DatatypeProperty ;
+    rdfs:domain ns1:NarratorContext ;
+    rdfs:range xsd:string .
+
+ns1:ontology a owl:Ontology ;
+    dcterms:title "Cyrus Unspoken: source-grounded tacit roles"@en ;
+    rdfs:comment "Teaching ontology. Role assignments characterize portrayals in passages; they are not biographical truths about Cyrus."@en .
+
+ns1:paraphrase a owl:DatatypeProperty ;
+    rdfs:domain ns1:Excerpt ;
+    rdfs:range xsd:string .
+
+ns1:proposalEvidence a owl:ObjectProperty ;
+    rdfs:domain ns1:AIProposal ;
+    rdfs:range ns1:EvidenceSpan .
+
+ns1:proposalExplanation a owl:DatatypeProperty ;
+    rdfs:domain ns1:AIProposal ;
+    rdfs:range xsd:string .
+
+ns1:proposalForClaim a owl:ObjectProperty ;
+    rdfs:domain ns1:AIProposal ;
+    rdfs:range ns1:NarrativeClaim .
+
+ns1:proposedRole a owl:ObjectProperty ;
+    rdfs:domain ns1:AIProposal ;
+    rdfs:range ns1:TacitRole .
+
+ns1:reviewNote a owl:DatatypeProperty ;
+    rdfs:range xsd:string .
+
+ns1:socialSetting a owl:DatatypeProperty ;
+    rdfs:domain ns1:HistoricalContext ;
+    rdfs:range xsd:string .
+
+ns1:sourceLocator a owl:DatatypeProperty ;
+    rdfs:domain ns1:Excerpt ;
+    rdfs:range xsd:string .
+
+ns1:spanText a owl:DatatypeProperty ;
+    rdfs:domain ns1:EvidenceSpan ;
+    rdfs:range xsd:string .
+
+ns1:CollectiveAgent a owl:Class ;
+    rdfs:subClassOf ns1:Agent .
+
+ns1:HumanImpact a ns1:ImplicationKind ;
+    rdfs:label "Human impact"@en .
+
+ns1:PoliticalImpact a ns1:ImplicationKind ;
+    rdfs:label "Political impact"@en .
+
+ns1:PriorCondition a ns1:ImplicationKind ;
+    rdfs:label "Prior condition"@en .
+
+ns1:RuleCaptivity a ns1:Rule ;
+    rdfs:label "Taking a captive implies a restriction of freedom"@en .
+
+ns1:RuleCityCapture a ns1:Rule ;
+    rdfs:label "Capturing a city suggests a political change of control"@en .
+
+ns1:RulePriorService a ns1:Rule ;
+    rdfs:label "Freeing from forced service presupposes an earlier burden"@en .
+
+ns1:Uncertain a ns1:EpistemicStatus ;
+    rdfs:label "Uncertain"@en .
+
+ns1:derivedBy a owl:ObjectProperty ;
+    rdfs:domain ns1:Depiction ;
+    rdfs:range ns1:Rule .
+
+ns1:excerpt_E01 a ns1:Excerpt ;
+    dcterms:source <https://www.livius.org/sources/content/cyrus-cylinder/cyrus-cylinder-translation/> ;
+    ns1:depictsAction ns1:action_E01 ;
+    ns1:fromSource ns1:source_cylinder ;
+    ns1:hasHistoricalContext ns1:historical_context_E01 ;
+    ns1:paraphrase "Cyrus's army entered Babylon without frightening its inhabitants." ;
+    ns1:sourceLocator "line 24" .
+
+ns1:excerpt_E02 a ns1:Excerpt ;
+    dcterms:source <https://www.livius.org/sources/content/cyrus-cylinder/cyrus-cylinder-translation/> ;
+    ns1:depictsAction ns1:action_E02 ;
+    ns1:fromSource ns1:source_cylinder ;
+    ns1:hasHistoricalContext ns1:historical_context_E02 ;
+    ns1:hasImplication ns1:implication_E02_PriorCondition ;
+    ns1:paraphrase "Cyrus freed Babylonian citizens from forced service." ;
+    ns1:sourceLocator "lines 25-26" .
+
+ns1:excerpt_E03 a ns1:Excerpt ;
+    dcterms:source <https://www.livius.org/sources/content/cyrus-cylinder/cyrus-cylinder-translation/> ;
+    ns1:depictsAction ns1:action_E03 ;
+    ns1:fromSource ns1:source_cylinder ;
+    ns1:hasHistoricalContext ns1:historical_context_E03 ;
+    ns1:paraphrase "Cyrus returned divine images to their sanctuaries." ;
+    ns1:sourceLocator "line 32" .
+
+ns1:excerpt_E04 a ns1:Excerpt ;
+    dcterms:source <https://www.livius.org/sources/content/cyrus-cylinder/cyrus-cylinder-translation/> ;
+    ns1:depictsAction ns1:action_E04 ;
+    ns1:fromSource ns1:source_cylinder ;
+    ns1:hasHistoricalContext ns1:historical_context_E04 ;
+    ns1:paraphrase "Cyrus rebuilt part of Babylon's quay wall." ;
+    ns1:sourceLocator "lines 39-41" .
+
+ns1:excerpt_E05 a ns1:Excerpt ;
+    dcterms:source <https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Herodotus/1b*.html> ;
+    ns1:depictsAction ns1:action_E05 ;
+    ns1:fromSource ns1:source_histories ;
+    ns1:hasHistoricalContext ns1:historical_context_E05 ;
+    ns1:hasImplication ns1:implication_E05_PoliticalImpact ;
+    ns1:paraphrase "Cyrus's forces captured Sardis after soldiers breached its wall." ;
+    ns1:sourceLocator "1.84" .
+
+ns1:excerpt_E06 a ns1:Excerpt ;
+    dcterms:source <https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Herodotus/1b*.html> ;
+    ns1:depictsAction ns1:action_E06 ;
+    ns1:fromSource ns1:source_histories ;
+    ns1:hasHistoricalContext ns1:historical_context_E06 ;
+    ns1:hasImplication ns1:implication_E06_HumanImpact ;
+    ns1:paraphrase "Cyrus's forces took Croesus captive after the fall of Sardis." ;
+    ns1:sourceLocator "1.86" .
+
+ns1:excerpt_E07 a ns1:Excerpt ;
+    dcterms:source <https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Herodotus/1b*.html> ;
+    ns1:depictsAction ns1:action_E07 ;
+    ns1:fromSource ns1:source_histories ;
+    ns1:hasHistoricalContext ns1:historical_context_E07 ;
+    ns1:paraphrase "Cyrus ordered the pyre extinguished and spared Croesus." ;
+    ns1:sourceLocator "1.86-88" .
+
+ns1:excerpt_E08 a ns1:Excerpt ;
+    dcterms:source <https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Herodotus/1d*.html> ;
+    ns1:depictsAction ns1:action_E08 ;
+    ns1:fromSource ns1:source_histories ;
+    ns1:hasHistoricalContext ns1:historical_context_E08 ;
+    ns1:paraphrase "Cyrus diverted the Euphrates so his soldiers entered Babylon." ;
+    ns1:sourceLocator "1.191" .
+
+ns1:excerpt_E09 a ns1:Excerpt ;
+    dcterms:source <https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0204%3Abook%3D8%3Achapter%3D2> ;
+    ns1:depictsAction ns1:action_E09 ;
+    ns1:fromSource ns1:source_cyropaedia ;
+    ns1:hasHistoricalContext ns1:historical_context_E09 ;
+    ns1:paraphrase "Cyrus supported companions during their misfortunes." ;
+    ns1:sourceLocator "8.2.1-2" .
+
+ns1:excerpt_E10 a ns1:Excerpt ;
+    dcterms:source <https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0204%3Abook%3D8%3Achapter%3D2> ;
+    ns1:depictsAction ns1:action_E10 ;
+    ns1:fromSource ns1:source_cyropaedia ;
+    ns1:hasHistoricalContext ns1:historical_context_E10 ;
+    ns1:paraphrase "Cyrus rewarded those whose service pleased him." ;
+    ns1:sourceLocator "8.2.3" .
+
+ns1:excerpt_E11 a ns1:Excerpt ;
+    dcterms:source <https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0204%3Abook%3D8%3Achapter%3D2> ;
+    ns1:depictsAction ns1:action_E11 ;
+    ns1:fromSource ns1:source_cyropaedia ;
+    ns1:hasHistoricalContext ns1:historical_context_E11 ;
+    ns1:paraphrase "Cyrus visited sick companions and provided what they needed." ;
+    ns1:sourceLocator "8.2.25" .
+
+ns1:excerpt_E12 a ns1:Excerpt ;
+    dcterms:source <https://www.cais-soas.com/CAIS/History/hakhamaneshian/xenophon/cyropaedia/xenophon_book_6.htm> ;
+    ns1:depictsAction ns1:action_E12 ;
+    ns1:fromSource ns1:source_cyropaedia ;
+    ns1:hasHistoricalContext ns1:historical_context_E12 ;
+    ns1:paraphrase "Cyrus rewarded the most efficient hunters." ;
+    ns1:sourceLocator "6.2.5" .
+
+ns1:hasEvidence a owl:ObjectProperty ;
+    rdfs:domain ns1:Depiction ;
+    rdfs:range ns1:Excerpt .
+
+ns1:hasSubject a owl:ObjectProperty ;
+    rdfs:domain ns1:Depiction ;
+    rdfs:range ns1:Agent .
+
+ns1:historical_context_E01 a ns1:HistoricalContext ;
+    ns1:narratedPeriod "539 BCE Babylon campaign" ;
+    ns1:socialSetting "Babylonian royal rule and conquest; a peaceful entry is the inscription's own presentation" .
+
+ns1:historical_context_E02 a ns1:HistoricalContext ;
+    ns1:narratedPeriod "around 539 BCE after the Babylon campaign" ;
+    ns1:socialSetting "Royal authority and imposed labor in Babylon as narrated by the inscription" .
+
+ns1:historical_context_E03 a ns1:HistoricalContext ;
+    ns1:narratedPeriod "around 539 BCE after the Babylon campaign" ;
+    ns1:socialSetting "Temple cults and the placement of divine images matter in this inscription" .
+
+ns1:historical_context_E04 a ns1:HistoricalContext ;
+    ns1:narratedPeriod "late sixth century BCE Babylon setting" ;
+    ns1:socialSetting "Royal building works and the city wall/quay setting in the inscription" .
+
+ns1:historical_context_E05 a ns1:HistoricalContext ;
+    ns1:narratedPeriod "mid sixth century BCE Lydia campaign" ;
+    ns1:socialSetting "Siege warfare and changing control of a royal city in Herodotus's narrative" .
+
+ns1:historical_context_E06 a ns1:HistoricalContext ;
+    ns1:narratedPeriod "mid sixth century BCE Lydia campaign" ;
+    ns1:socialSetting "War and captivity of a defeated ruler in Herodotus's narrative" .
+
+ns1:historical_context_E07 a ns1:HistoricalContext ;
+    ns1:narratedPeriod "mid sixth century BCE Lydia campaign" ;
+    ns1:socialSetting "The reported pyre precedes the act of mercy; interpret the episode as a whole" .
+
+ns1:historical_context_E08 a ns1:HistoricalContext ;
+    ns1:narratedPeriod "539 BCE Babylon campaign" ;
+    ns1:socialSetting "Military tactics and the entry into a defended city in Herodotus's narrative" .
+
+ns1:historical_context_E09 a ns1:HistoricalContext ;
+    ns1:narratedPeriod "sixth century BCE literary setting" ;
+    ns1:socialSetting "Greek later account of Persian courtly friendship and leadership" .
+
+ns1:historical_context_E10 a ns1:HistoricalContext ;
+    ns1:narratedPeriod "sixth century BCE literary setting" ;
+    ns1:socialSetting "Reward and reciprocal loyalty in Xenophon's idealized Persian court" .
+
+ns1:historical_context_E11 a ns1:HistoricalContext ;
+    ns1:narratedPeriod "sixth century BCE literary setting" ;
+    ns1:socialSetting "Care for companions as a literary quality of leadership" .
+
+ns1:historical_context_E12 a ns1:HistoricalContext ;
+    ns1:narratedPeriod "sixth century BCE literary setting" ;
+    ns1:socialSetting "Military training and rewards within a literary portrait of leadership" .
+
+ns1:historical_context_E13 a ns1:HistoricalContext ;
+    ns1:narratedPeriod "late sixth century BCE Babylon setting" ;
+    ns1:socialSetting "Royal lineage and titulary legitimating the new ruler in the inscription" .
+
+ns1:historical_context_E14 a ns1:HistoricalContext ;
+    ns1:narratedPeriod "mid sixth century BCE campaign toward Babylon" ;
+    ns1:socialSetting "Herodotus's episode about the Gyndes; no target action category" .
+
+ns1:hybrid_claim_D02_4b885e0a_0 a ns1:NarrativeClaim ;
+    ns1:claimAction ns1:hybrid_action_D02_4b885e0a_0 ;
+    ns1:claimAgent ns1:Cyrus ;
+    ns1:claimEvidence ns1:hybrid_span_D02_4b885e0a_0 ;
+    ns1:claimPolarity ns1:Negative ;
+    ns1:claimStatus ns1:Asserted .
+
+ns1:hybrid_claim_D08_d247fc65_1 a ns1:NarrativeClaim ;
+    ns1:claimAction ns1:hybrid_action_D08_d247fc65_1 ;
+    ns1:claimAgent ns1:Cyrus ;
+    ns1:claimEvidence ns1:hybrid_span_D08_d247fc65_1 ;
+    ns1:claimPolarity ns1:Positive ;
+    ns1:claimStatus ns1:Asserted .
+
+ns1:hybrid_claim_D09_3f375487_0 a ns1:NarrativeClaim ;
+    ns1:claimAction ns1:hybrid_action_D09_3f375487_0 ;
+    ns1:claimAgent ns1:Cyrus ;
+    ns1:claimEvidence ns1:hybrid_span_D09_3f375487_0 ;
+    ns1:claimPolarity ns1:Negative ;
+    ns1:claimStatus ns1:Asserted .
+
+ns1:hybrid_excerpt_D02_4b885e0a a ns1:Excerpt ;
+    ns1:depictsAction ns1:hybrid_action_D02_4b885e0a_0 ;
+    ns1:fromSource ns1:hybrid_source_synthetic_demo_ebdc2ffc ;
+    ns1:hasHistoricalContext ns1:hybrid_historical_D02_4b885e0a ;
+    ns1:hasNarrativeClaim ns1:hybrid_claim_D02_4b885e0a_0 ;
+    ns1:inDataset ns1:demo_synthetic_dataset ;
+    ns1:isSynthetic true ;
+    ns1:paraphrase "Cyrus did not rebuild the sanctuary." ;
+    ns1:sourceLocator "D02" .
+
+ns1:hybrid_historical_D01_b627b6c8 a ns1:HistoricalContext ;
+    ns1:narratedPeriod "Unspecified fictional setting" .
+
+ns1:hybrid_historical_D02_4b885e0a a ns1:HistoricalContext ;
+    ns1:narratedPeriod "Unspecified fictional setting" .
+
+ns1:hybrid_historical_D03_d55b52a5 a ns1:HistoricalContext ;
+    ns1:narratedPeriod "Unspecified fictional setting" .
+
+ns1:hybrid_historical_D04_1dafca8e a ns1:HistoricalContext ;
+    ns1:narratedPeriod "Unspecified fictional setting" .
+
+ns1:hybrid_historical_D05_1a2e7dcc a ns1:HistoricalContext ;
+    ns1:narratedPeriod "Unspecified fictional setting" .
+
+ns1:hybrid_historical_D06_5ebca0cc a ns1:HistoricalContext ;
+    ns1:narratedPeriod "Unspecified fictional setting" .
+
+ns1:hybrid_historical_D07_d0af77a7 a ns1:HistoricalContext ;
+    ns1:narratedPeriod "Unspecified fictional setting" .
+
+ns1:hybrid_historical_D08_d247fc65 a ns1:HistoricalContext ;
+    ns1:narratedPeriod "Unspecified fictional setting" .
+
+ns1:hybrid_historical_D09_3f375487 a ns1:HistoricalContext ;
+    ns1:narratedPeriod "Unspecified fictional setting" .
+
+ns1:hybrid_historical_D10_f0dd3c3a a ns1:HistoricalContext ;
+    ns1:narratedPeriod "Unspecified fictional setting" .
+
+ns1:hybrid_historical_D11_2aecefe6 a ns1:HistoricalContext ;
+    ns1:narratedPeriod "Unspecified fictional setting" .
+
+ns1:hybrid_historical_D12_cbd28464 a ns1:HistoricalContext ;
+    ns1:narratedPeriod "Unspecified fictional setting" .
+
+ns1:hybrid_narrator_synthetic_demo_ebdc2ffc a ns1:NarratorContext ;
+    ns1:narratorPeriod "Modern constructed exercise" ;
+    ns1:narratorViewpoint "Designed to test extraction limitations" .
+
+ns1:hybrid_role_CruelRuler_f94f1b32 a ns1:TacitRole ;
+    rdfs:label "CruelRuler" .
+
+ns1:hybrid_role_DynasticLegitimizer_25d0b02f a ns1:TacitRole ;
+    rdfs:label "DynasticLegitimizer" .
+
+ns1:hybrid_role_Lawgiver_6706fa51 a ns1:TacitRole ;
+    rdfs:label "Lawgiver" .
+
+ns1:hybrid_role_Liberator_febbd615 a ns1:TacitRole ;
+    rdfs:label "Liberator" .
+
+ns1:hybrid_role_Mediator_2301623d a ns1:TacitRole ;
+    rdfs:label "Mediator" .
+
+ns1:hybrid_role_MercifulProtector_fa890190 a ns1:TacitRole ;
+    rdfs:label "MercifulProtector" .
+
+ns1:hybrid_role_MercifulRuler_bf8a8235 a ns1:TacitRole ;
+    rdfs:label "MercifulRuler" .
+
+ns1:hybrid_role_ReliefProvider_2476ce3f a ns1:TacitRole ;
+    rdfs:label "ReliefProvider" .
+
+ns1:hybrid_span_D01_b627b6c8_0 a ns1:EvidenceSpan ;
+    ns1:evidenceInExcerpt ns1:hybrid_excerpt_D01_b627b6c8 ;
+    ns1:spanText "restored the damaged shrine" .
+
+ns1:hybrid_span_D01_b627b6c8_1 a ns1:EvidenceSpan ;
+    ns1:evidenceInExcerpt ns1:hybrid_excerpt_D01_b627b6c8 ;
+    ns1:spanText "rewarded its workers" .
+
+ns1:hybrid_span_D02_4b885e0a_0 a ns1:EvidenceSpan ;
+    ns1:evidenceInExcerpt ns1:hybrid_excerpt_D02_4b885e0a ;
+    ns1:spanText "did not rebuild the sanctuary" .
+
+ns1:hybrid_span_D03_d55b52a5_0 a ns1:EvidenceSpan ;
+    ns1:evidenceInExcerpt ns1:hybrid_excerpt_D03_d55b52a5 ;
+    ns1:spanText "may have repaired the temple" .
+
+ns1:hybrid_span_D04_1dafca8e_0 a ns1:EvidenceSpan ;
+    ns1:evidenceInExcerpt ns1:hybrid_excerpt_D04_1dafca8e ;
+    ns1:spanText "Cyrus captured the fortress" .
+
+ns1:hybrid_span_D04_1dafca8e_1 a ns1:EvidenceSpan ;
+    ns1:evidenceInExcerpt ns1:hybrid_excerpt_D04_1dafca8e ;
+    ns1:spanText "Araspes spared the captives" .
+
+ns1:hybrid_span_D05_1a2e7dcc_0 a ns1:EvidenceSpan ;
+    ns1:evidenceInExcerpt ns1:hybrid_excerpt_D05_1a2e7dcc ;
+    ns1:spanText "listed his ancestry and royal titles" .
+
+ns1:hybrid_span_D06_5ebca0cc_0 a ns1:EvidenceSpan ;
+    ns1:evidenceInExcerpt ns1:hybrid_excerpt_D06_5ebca0cc ;
+    ns1:spanText "Cyrus was merciful" .
+
+ns1:hybrid_span_D06_5ebca0cc_1 a ns1:EvidenceSpan ;
+    ns1:evidenceInExcerpt ns1:hybrid_excerpt_D06_5ebca0cc ;
+    ns1:spanText "calls him cruel" .
+
+ns1:hybrid_span_D07_d0af77a7_0 a ns1:EvidenceSpan ;
+    ns1:evidenceInExcerpt ns1:hybrid_excerpt_D07_d0af77a7 ;
+    ns1:spanText "repaired the city walls" .
+
+ns1:hybrid_span_D07_d0af77a7_1 a ns1:EvidenceSpan ;
+    ns1:evidenceInExcerpt ns1:hybrid_excerpt_D07_d0af77a7 ;
+    ns1:spanText "sent food to displaced families" .
+
+ns1:hybrid_span_D08_d247fc65_0 a ns1:EvidenceSpan ;
+    ns1:evidenceInExcerpt ns1:hybrid_excerpt_D08_d247fc65 ;
+    ns1:spanText "The army entered Babylon" .
+
+ns1:hybrid_span_D08_d247fc65_1 a ns1:EvidenceSpan ;
+    ns1:evidenceInExcerpt ns1:hybrid_excerpt_D08_d247fc65 ;
+    ns1:spanText "Cyrus remained outside" .
+
+ns1:hybrid_span_D09_3f375487_0 a ns1:EvidenceSpan ;
+    ns1:evidenceInExcerpt ns1:hybrid_excerpt_D09_3f375487 ;
+    ns1:spanText "never freed the prisoners" .
+
+ns1:hybrid_span_D09_3f375487_1 a ns1:EvidenceSpan ;
+    ns1:evidenceInExcerpt ns1:hybrid_excerpt_D09_3f375487 ;
+    ns1:spanText "some writers said he did" .
+
+ns1:hybrid_span_D10_f0dd3c3a_0 a ns1:EvidenceSpan ;
+    ns1:evidenceInExcerpt ns1:hybrid_excerpt_D10_f0dd3c3a ;
+    ns1:spanText "believed to have conquered the region" .
+
+ns1:hybrid_span_D11_2aecefe6_0 a ns1:EvidenceSpan ;
+    ns1:evidenceInExcerpt ns1:hybrid_excerpt_D11_2aecefe6 ;
+    ns1:spanText "established new courts" .
+
+ns1:hybrid_span_D11_2aecefe6_1 a ns1:EvidenceSpan ;
+    ns1:evidenceInExcerpt ns1:hybrid_excerpt_D11_2aecefe6 ;
+    ns1:spanText "resolved disputes peacefully" .
+
+ns1:hybrid_span_role_D01_b627b6c8_0_0 a ns1:EvidenceSpan ;
+    ns1:evidenceInExcerpt ns1:hybrid_excerpt_D01_b627b6c8 ;
+    ns1:spanText "restored the damaged shrine" .
+
+ns1:hybrid_span_role_D01_b627b6c8_1_0 a ns1:EvidenceSpan ;
+    ns1:evidenceInExcerpt ns1:hybrid_excerpt_D01_b627b6c8 ;
+    ns1:spanText "rewarded its workers" .
+
+ns1:hybrid_span_role_D03_d55b52a5_0_0 a ns1:EvidenceSpan ;
+    ns1:evidenceInExcerpt ns1:hybrid_excerpt_D03_d55b52a5 ;
+    ns1:spanText "may have repaired the temple" .
+
+ns1:hybrid_span_role_D04_1dafca8e_0_0 a ns1:EvidenceSpan ;
+    ns1:evidenceInExcerpt ns1:hybrid_excerpt_D04_1dafca8e ;
+    ns1:spanText "captured the fortress" .
+
+ns1:hybrid_span_role_D04_1dafca8e_1_0 a ns1:EvidenceSpan ;
+    ns1:evidenceInExcerpt ns1:hybrid_excerpt_D04_1dafca8e ;
+    ns1:spanText "spared the captives" .
+
+ns1:hybrid_span_role_D05_1a2e7dcc_0_0 a ns1:EvidenceSpan ;
+    ns1:evidenceInExcerpt ns1:hybrid_excerpt_D05_1a2e7dcc ;
+    ns1:spanText "listed his ancestry and royal titles" .
+
+ns1:hybrid_span_role_D06_5ebca0cc_0_0 a ns1:EvidenceSpan ;
+    ns1:evidenceInExcerpt ns1:hybrid_excerpt_D06_5ebca0cc ;
+    ns1:spanText "Cyrus was merciful" .
+
+ns1:hybrid_span_role_D06_5ebca0cc_1_0 a ns1:EvidenceSpan ;
+    ns1:evidenceInExcerpt ns1:hybrid_excerpt_D06_5ebca0cc ;
+    ns1:spanText "calls him cruel" .
+
+ns1:hybrid_span_role_D07_d0af77a7_0_0 a ns1:EvidenceSpan ;
+    ns1:evidenceInExcerpt ns1:hybrid_excerpt_D07_d0af77a7 ;
+    ns1:spanText "repaired the city walls" .
+
+ns1:hybrid_span_role_D07_d0af77a7_1_0 a ns1:EvidenceSpan ;
+    ns1:evidenceInExcerpt ns1:hybrid_excerpt_D07_d0af77a7 ;
+    ns1:spanText "sent food to displaced families" .
+
+ns1:hybrid_span_role_D08_d247fc65_0_0 a ns1:EvidenceSpan ;
+    ns1:evidenceInExcerpt ns1:hybrid_excerpt_D08_d247fc65 ;
+    ns1:spanText "The army entered Babylon" .
+
+ns1:hybrid_span_role_D09_3f375487_1_0 a ns1:EvidenceSpan ;
+    ns1:evidenceInExcerpt ns1:hybrid_excerpt_D09_3f375487 ;
+    ns1:spanText "some writers said he did" .
+
+ns1:hybrid_span_role_D10_f0dd3c3a_0_0 a ns1:EvidenceSpan ;
+    ns1:evidenceInExcerpt ns1:hybrid_excerpt_D10_f0dd3c3a ;
+    ns1:spanText "believed to have conquered the region" .
+
+ns1:hybrid_span_role_D11_2aecefe6_0_0 a ns1:EvidenceSpan ;
+    ns1:evidenceInExcerpt ns1:hybrid_excerpt_D11_2aecefe6 ;
+    ns1:spanText "established new courts" .
+
+ns1:hybrid_span_role_D11_2aecefe6_1_0 a ns1:EvidenceSpan ;
+    ns1:evidenceInExcerpt ns1:hybrid_excerpt_D11_2aecefe6 ;
+    ns1:spanText "resolved disputes peacefully" .
+
+ns1:implication_E02_PriorCondition a ns1:TacitImplication ;
+    ns1:affectedEntity "Babylonian citizens" ;
+    ns1:implicationDerivedBy ns1:RulePriorService ;
+    ns1:implicationKind ns1:PriorCondition ;
+    ns1:implicationText "The passage presupposes an earlier burden of forced service." ;
+    ns1:implicationTriggeredBy ns1:action_E02 .
+
+ns1:implication_E05_PoliticalImpact a ns1:TacitImplication ;
+    ns1:affectedEntity "Sardis" ;
+    ns1:implicationDerivedBy ns1:RuleCityCapture ;
+    ns1:implicationKind ns1:PoliticalImpact ;
+    ns1:implicationText "The city's capture suggests a change of political control in this narrative." ;
+    ns1:implicationTriggeredBy ns1:action_E05 .
+
+ns1:implication_E06_HumanImpact a ns1:TacitImplication ;
+    ns1:affectedEntity "Croesus" ;
+    ns1:implicationDerivedBy ns1:RuleCaptivity ;
+    ns1:implicationKind ns1:HumanImpact ;
+    ns1:implicationText "Captivity implies a restriction of Croesus's personal freedom." ;
+    ns1:implicationTriggeredBy ns1:action_E06 .
+
+ns1:narrator_context_cylinder a ns1:NarratorContext ;
+    dcterms:source <https://www.britishmuseum.org/collection/object/W_1880-0617-1941> ;
+    ns1:narratorExpectations "Legitimate kingship is conveyed through restoration of cults and relief of burdens; this is a reading of the inscription rather than a survey of all Babylonian views" ;
+    ns1:narratorPeriod "late sixth century BCE" ;
+    ns1:narratorViewpoint "Official Babylonian royal inscription associated with Cyrus's takeover" .
+
+ns1:narrator_context_cyropaedia a ns1:NarratorContext ;
+    dcterms:source <https://www.metmuseum.org/it/perspectives/cyrus-the-great> ;
+    ns1:narratorExpectations "Generosity and care serve a literary argument about leadership; treat these episodes as Xenophon's presentation rather than verified eyewitness reports" ;
+    ns1:narratorPeriod "fourth century BCE" ;
+    ns1:narratorViewpoint "Later Greek literary portrayal of Cyrus as an exemplary leader" .
+
+ns1:narrator_context_histories a ns1:NarratorContext ;
+    dcterms:source <https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Herodotus/1b*.html> ;
+    ns1:narratorExpectations "The Croesus story stages reversals of fortune and royal judgment; the pyre episode complicates a simple mercy label" ;
+    ns1:narratorPeriod "fifth century BCE" ;
+    ns1:narratorViewpoint "Later Greek historian narrating Cyrus and Croesus" .
+
+ns1:portraysAs a owl:ObjectProperty ;
+    rdfs:domain ns1:Depiction ;
+    rdfs:range ns1:TacitRole .
+
+ns1:triggeredBy a owl:ObjectProperty ;
+    rdfs:domain ns1:Depiction ;
+    rdfs:range ns1:Action .
+
+ns1:Dataset a owl:Class ;
+    rdfs:label "Dataset"@en .
+
+ns1:Disputed a ns1:EpistemicStatus ;
+    rdfs:label "Disputed"@en .
+
+ns1:Person a owl:Class ;
+    rdfs:label "Person"@en ;
+    rdfs:subClassOf ns1:Agent .
+
+ns1:Reported a ns1:EpistemicStatus ;
+    rdfs:label "Attributed to another speaker"@en .
+
+ns1:RuleRestoration a ns1:Rule ;
+    rdfs:label "Restoration action suggests Restorer"@en .
+
+ns1:action_E01 a ns1:Conquest ;
+    ns1:hasAgent ns1:Cyrus ;
+    ns1:matchedCue "entered Babylon" .
+
+ns1:action_E03 a ns1:Restoration ;
+    ns1:hasAgent ns1:Cyrus ;
+    ns1:matchedCue "returned" .
+
+ns1:action_E04 a ns1:Restoration ;
+    ns1:hasAgent ns1:Cyrus ;
+    ns1:matchedCue "rebuilt" .
+
+ns1:action_E07 a ns1:GoodGovernance ;
+    ns1:hasAgent ns1:Cyrus ;
+    ns1:matchedCue "spared" .
+
+ns1:action_E08 a ns1:Conquest ;
+    ns1:hasAgent ns1:Cyrus ;
+    ns1:matchedCue "entered Babylon" .
+
+ns1:action_E09 a ns1:GoodGovernance ;
+    ns1:hasAgent ns1:Cyrus ;
+    ns1:matchedCue "supported" .
+
+ns1:action_E10 a ns1:GoodGovernance ;
+    ns1:hasAgent ns1:Cyrus ;
+    ns1:matchedCue "rewarded" .
+
+ns1:action_E11 a ns1:GoodGovernance ;
+    ns1:hasAgent ns1:Cyrus ;
+    ns1:matchedCue "visited sick" .
+
+ns1:action_E12 a ns1:GoodGovernance ;
+    ns1:hasAgent ns1:Cyrus ;
+    ns1:matchedCue "rewarded" .
+
+ns1:hybrid_action_D02_4b885e0a_0 a ns1:Action,
+        ns1:Restoration ;
+    ns1:actionCategory "Restoration" ;
+    ns1:actionLabel "rebuild" ;
+    ns1:hasAgent ns1:Cyrus .
+
+ns1:hybrid_action_D03_d55b52a5_0 a ns1:Action,
+        ns1:Restoration ;
+    ns1:actionCategory "Restoration" ;
+    ns1:actionLabel "repaired" ;
+    ns1:hasAgent ns1:Cyrus .
+
+ns1:hybrid_action_D06_5ebca0cc_0 a ns1:Action ;
+    ns1:actionCategory "Characterization" ;
+    ns1:actionLabel "was merciful" ;
+    ns1:hasAgent ns1:Cyrus .
+
+ns1:hybrid_action_D06_5ebca0cc_1 a ns1:Action ;
+    ns1:actionCategory "Characterization" ;
+    ns1:actionLabel "calls him cruel" ;
+    ns1:hasAgent ns1:Cyrus .
+
+ns1:hybrid_action_D08_d247fc65_1 a ns1:Action ;
+    ns1:actionCategory "StayingOutside" ;
+    ns1:actionLabel "remained" ;
+    ns1:hasAgent ns1:Cyrus .
+
+ns1:hybrid_action_D09_3f375487_0 a ns1:Action ;
+    ns1:actionCategory "Release" ;
+    ns1:actionLabel "freed" ;
+    ns1:hasAgent ns1:Cyrus .
+
+ns1:hybrid_action_D09_3f375487_1 a ns1:Action ;
+    ns1:actionCategory "Release" ;
+    ns1:actionLabel "freed" ;
+    ns1:hasAgent ns1:Cyrus .
+
+ns1:hybrid_action_D10_f0dd3c3a_0 a ns1:Action,
+        ns1:Conquest ;
+    ns1:actionCategory "Conquest" ;
+    ns1:actionLabel "conquered" ;
+    ns1:hasAgent ns1:Cyrus .
+
+ns1:hybrid_claim_D01_b627b6c8_0 a ns1:NarrativeClaim ;
+    ns1:claimAction ns1:hybrid_action_D01_b627b6c8_0 ;
+    ns1:claimAgent ns1:Cyrus ;
+    ns1:claimEvidence ns1:hybrid_span_D01_b627b6c8_0 ;
+    ns1:claimPolarity ns1:Positive ;
+    ns1:claimStatus ns1:Asserted .
+
+ns1:hybrid_claim_D01_b627b6c8_1 a ns1:NarrativeClaim ;
+    ns1:claimAction ns1:hybrid_action_D01_b627b6c8_1 ;
+    ns1:claimAgent ns1:Cyrus ;
+    ns1:claimEvidence ns1:hybrid_span_D01_b627b6c8_1 ;
+    ns1:claimPolarity ns1:Positive ;
+    ns1:claimStatus ns1:Asserted .
+
+ns1:hybrid_claim_D03_d55b52a5_0 a ns1:NarrativeClaim ;
+    ns1:claimAction ns1:hybrid_action_D03_d55b52a5_0 ;
+    ns1:claimAgent ns1:Cyrus ;
+    ns1:claimEvidence ns1:hybrid_span_D03_d55b52a5_0 ;
+    ns1:claimPolarity ns1:Positive ;
+    ns1:claimStatus ns1:Uncertain .
+
+ns1:hybrid_claim_D04_1dafca8e_0 a ns1:NarrativeClaim ;
+    ns1:claimAction ns1:hybrid_action_D04_1dafca8e_0 ;
+    ns1:claimAgent ns1:Cyrus ;
+    ns1:claimEvidence ns1:hybrid_span_D04_1dafca8e_0 ;
+    ns1:claimPolarity ns1:Positive ;
+    ns1:claimStatus ns1:Asserted .
+
+ns1:hybrid_claim_D04_1dafca8e_1 a ns1:NarrativeClaim ;
+    ns1:claimAction ns1:hybrid_action_D04_1dafca8e_1 ;
+    ns1:claimAgent ns1:hybrid_actor_Araspes_e5ec7fc0 ;
+    ns1:claimEvidence ns1:hybrid_span_D04_1dafca8e_1 ;
+    ns1:claimPolarity ns1:Positive ;
+    ns1:claimStatus ns1:Asserted .
+
+ns1:hybrid_claim_D05_1a2e7dcc_0 a ns1:NarrativeClaim ;
+    ns1:claimAction ns1:hybrid_action_D05_1a2e7dcc_0 ;
+    ns1:claimAgent ns1:Cyrus ;
+    ns1:claimEvidence ns1:hybrid_span_D05_1a2e7dcc_0 ;
+    ns1:claimPolarity ns1:Positive ;
+    ns1:claimStatus ns1:Asserted .
+
+ns1:hybrid_claim_D06_5ebca0cc_0 a ns1:NarrativeClaim ;
+    ns1:claimAction ns1:hybrid_action_D06_5ebca0cc_0 ;
+    ns1:claimAgent ns1:Cyrus ;
+    ns1:claimEvidence ns1:hybrid_span_D06_5ebca0cc_0 ;
+    ns1:claimPolarity ns1:Positive ;
+    ns1:claimStatus ns1:Disputed .
+
+ns1:hybrid_claim_D06_5ebca0cc_1 a ns1:NarrativeClaim ;
+    ns1:claimAction ns1:hybrid_action_D06_5ebca0cc_1 ;
+    ns1:claimAgent ns1:Cyrus ;
+    ns1:claimEvidence ns1:hybrid_span_D06_5ebca0cc_1 ;
+    ns1:claimPolarity ns1:Positive ;
+    ns1:claimStatus ns1:Disputed .
+
+ns1:hybrid_claim_D07_d0af77a7_0 a ns1:NarrativeClaim ;
+    ns1:claimAction ns1:hybrid_action_D07_d0af77a7_0 ;
+    ns1:claimAgent ns1:Cyrus ;
+    ns1:claimEvidence ns1:hybrid_span_D07_d0af77a7_0 ;
+    ns1:claimPolarity ns1:Positive ;
+    ns1:claimStatus ns1:Asserted .
+
+ns1:hybrid_claim_D07_d0af77a7_1 a ns1:NarrativeClaim ;
+    ns1:claimAction ns1:hybrid_action_D07_d0af77a7_1 ;
+    ns1:claimAgent ns1:Cyrus ;
+    ns1:claimEvidence ns1:hybrid_span_D07_d0af77a7_1 ;
+    ns1:claimPolarity ns1:Positive ;
+    ns1:claimStatus ns1:Asserted .
+
+ns1:hybrid_claim_D08_d247fc65_0 a ns1:NarrativeClaim ;
+    ns1:claimAction ns1:hybrid_action_D08_d247fc65_0 ;
+    ns1:claimAgent ns1:hybrid_actor_The_army_8968d125 ;
+    ns1:claimEvidence ns1:hybrid_span_D08_d247fc65_0 ;
+    ns1:claimPolarity ns1:Positive ;
+    ns1:claimStatus ns1:Asserted .
+
+ns1:hybrid_claim_D09_3f375487_1 a ns1:NarrativeClaim ;
+    ns1:claimAction ns1:hybrid_action_D09_3f375487_1 ;
+    ns1:claimAgent ns1:Cyrus ;
+    ns1:claimEvidence ns1:hybrid_span_D09_3f375487_1 ;
+    ns1:claimPolarity ns1:Positive ;
+    ns1:claimStatus ns1:Reported .
+
+ns1:hybrid_claim_D10_f0dd3c3a_0 a ns1:NarrativeClaim ;
+    ns1:claimAction ns1:hybrid_action_D10_f0dd3c3a_0 ;
+    ns1:claimAgent ns1:Cyrus ;
+    ns1:claimEvidence ns1:hybrid_span_D10_f0dd3c3a_0 ;
+    ns1:claimPolarity ns1:Positive ;
+    ns1:claimStatus ns1:Reported .
+
+ns1:hybrid_claim_D11_2aecefe6_0 a ns1:NarrativeClaim ;
+    ns1:claimAction ns1:hybrid_action_D11_2aecefe6_0 ;
+    ns1:claimAgent ns1:Cyrus ;
+    ns1:claimEvidence ns1:hybrid_span_D11_2aecefe6_0 ;
+    ns1:claimPolarity ns1:Positive ;
+    ns1:claimStatus ns1:Asserted .
+
+ns1:hybrid_claim_D11_2aecefe6_1 a ns1:NarrativeClaim ;
+    ns1:claimAction ns1:hybrid_action_D11_2aecefe6_1 ;
+    ns1:claimAgent ns1:Cyrus ;
+    ns1:claimEvidence ns1:hybrid_span_D11_2aecefe6_1 ;
+    ns1:claimPolarity ns1:Positive ;
+    ns1:claimStatus ns1:Asserted .
+
+ns1:hybrid_excerpt_D03_d55b52a5 a ns1:Excerpt ;
+    ns1:depictsAction ns1:hybrid_action_D03_d55b52a5_0 ;
+    ns1:fromSource ns1:hybrid_source_synthetic_demo_ebdc2ffc ;
+    ns1:hasHistoricalContext ns1:hybrid_historical_D03_d55b52a5 ;
+    ns1:hasNarrativeClaim ns1:hybrid_claim_D03_d55b52a5_0 ;
+    ns1:inDataset ns1:demo_synthetic_dataset ;
+    ns1:isSynthetic true ;
+    ns1:paraphrase "Some chroniclers claimed that Cyrus may have repaired the temple." ;
+    ns1:sourceLocator "D03" .
+
+ns1:hybrid_excerpt_D10_f0dd3c3a a ns1:Excerpt ;
+    ns1:depictsAction ns1:hybrid_action_D10_f0dd3c3a_0 ;
+    ns1:fromSource ns1:hybrid_source_synthetic_demo_ebdc2ffc ;
+    ns1:hasHistoricalContext ns1:hybrid_historical_D10_f0dd3c3a ;
+    ns1:hasNarrativeClaim ns1:hybrid_claim_D10_f0dd3c3a_0 ;
+    ns1:inDataset ns1:demo_synthetic_dataset ;
+    ns1:isSynthetic true ;
+    ns1:paraphrase "Cyrus was believed to have conquered the region, but the source offers no evidence." ;
+    ns1:sourceLocator "D10" .
+
+ns1:InterpretationMethod a owl:Class .
+
+ns1:Negative a ns1:Polarity ;
+    rdfs:label "Negated"@en .
+
+ns1:Polarity a owl:Class .
+
+ns1:action_E02 a ns1:GoodGovernance ;
+    ns1:hasAgent ns1:Cyrus ;
+    ns1:matchedCue "freed" .
+
+ns1:action_E05 a ns1:Conquest ;
+    ns1:hasAgent ns1:Cyrus ;
+    ns1:matchedCue "captured" .
+
+ns1:action_E06 a ns1:Conquest ;
+    ns1:hasAgent ns1:Cyrus ;
+    ns1:matchedCue "took Croesus captive" .
+
+ns1:hybrid_action_D01_b627b6c8_0 a ns1:Action,
+        ns1:Restoration ;
+    ns1:actionCategory "Restoration" ;
+    ns1:actionLabel "restored" ;
+    ns1:hasAgent ns1:Cyrus .
+
+ns1:hybrid_action_D01_b627b6c8_1 a ns1:Action ;
+    ns1:actionCategory "Rewarding" ;
+    ns1:actionLabel "rewarded" ;
+    ns1:hasAgent ns1:Cyrus .
+
+ns1:hybrid_action_D04_1dafca8e_0 a ns1:Action,
+        ns1:Conquest ;
+    ns1:actionCategory "Conquest" ;
+    ns1:actionLabel "captured" ;
+    ns1:hasAgent ns1:Cyrus .
+
+ns1:hybrid_action_D04_1dafca8e_1 a ns1:Action ;
+    ns1:actionCategory "Mercy" ;
+    ns1:actionLabel "spared" ;
+    ns1:hasAgent ns1:hybrid_actor_Araspes_e5ec7fc0 .
+
+ns1:hybrid_action_D05_1a2e7dcc_0 a ns1:Action ;
+    ns1:actionCategory "DeclaredLineage" ;
+    ns1:actionLabel "listed" ;
+    ns1:hasAgent ns1:Cyrus .
+
+ns1:hybrid_action_D07_d0af77a7_0 a ns1:Action,
+        ns1:Restoration ;
+    ns1:actionCategory "Restoration" ;
+    ns1:actionLabel "repaired" ;
+    ns1:hasAgent ns1:Cyrus .
+
+ns1:hybrid_action_D07_d0af77a7_1 a ns1:Action ;
+    ns1:actionCategory "Relief" ;
+    ns1:actionLabel "sent food" ;
+    ns1:hasAgent ns1:Cyrus .
+
+ns1:hybrid_action_D08_d247fc65_0 a ns1:Action,
+        ns1:Conquest ;
+    ns1:actionCategory "Conquest" ;
+    ns1:actionLabel "entered" ;
+    ns1:hasAgent ns1:hybrid_actor_The_army_8968d125 .
+
+ns1:hybrid_action_D11_2aecefe6_0 a ns1:Action ;
+    ns1:actionCategory "EstablishedInstitutions" ;
+    ns1:actionLabel "established" ;
+    ns1:hasAgent ns1:Cyrus .
+
+ns1:hybrid_action_D11_2aecefe6_1 a ns1:Action ;
+    ns1:actionCategory "Mediation" ;
+    ns1:actionLabel "resolved" ;
+    ns1:hasAgent ns1:Cyrus .
+
+ns1:hybrid_actor_Araspes_e5ec7fc0 a ns1:Person ;
+    rdfs:label "Araspes" .
+
+ns1:hybrid_actor_The_army_8968d125 a ns1:CollectiveAgent ;
+    rdfs:label "The army" .
+
+ns1:hybrid_excerpt_D05_1a2e7dcc a ns1:Excerpt ;
+    ns1:depictsAction ns1:hybrid_action_D05_1a2e7dcc_0 ;
+    ns1:fromSource ns1:hybrid_source_synthetic_demo_ebdc2ffc ;
+    ns1:hasHistoricalContext ns1:hybrid_historical_D05_1a2e7dcc ;
+    ns1:hasNarrativeClaim ns1:hybrid_claim_D05_1a2e7dcc_0 ;
+    ns1:inDataset ns1:demo_synthetic_dataset ;
+    ns1:isSynthetic true ;
+    ns1:paraphrase "Cyrus listed his ancestry and royal titles." ;
+    ns1:sourceLocator "D05" .
+
+ns1:hybrid_excerpt_D09_3f375487 a ns1:Excerpt ;
+    ns1:depictsAction ns1:hybrid_action_D09_3f375487_0,
+        ns1:hybrid_action_D09_3f375487_1 ;
+    ns1:fromSource ns1:hybrid_source_synthetic_demo_ebdc2ffc ;
+    ns1:hasHistoricalContext ns1:hybrid_historical_D09_3f375487 ;
+    ns1:hasNarrativeClaim ns1:hybrid_claim_D09_3f375487_0,
+        ns1:hybrid_claim_D09_3f375487_1 ;
+    ns1:inDataset ns1:demo_synthetic_dataset ;
+    ns1:isSynthetic true ;
+    ns1:paraphrase "Cyrus never freed the prisoners, although some writers said he did." ;
+    ns1:sourceLocator "D09" .
+
+ns1:ImplicationKind a owl:Class ;
+    rdfs:label "Kind of tacit implication"@en .
+
+ns1:ReviewStatus a owl:Class .
+
+ns1:RuleConquest a ns1:Rule ;
+    rdfs:label "Conquest action suggests Conqueror"@en .
+
+ns1:hybrid_excerpt_D06_5ebca0cc a ns1:Excerpt ;
+    ns1:depictsAction ns1:hybrid_action_D06_5ebca0cc_0,
+        ns1:hybrid_action_D06_5ebca0cc_1 ;
+    ns1:fromSource ns1:hybrid_source_synthetic_demo_ebdc2ffc ;
+    ns1:hasHistoricalContext ns1:hybrid_historical_D06_5ebca0cc ;
+    ns1:hasNarrativeClaim ns1:hybrid_claim_D06_5ebca0cc_0,
+        ns1:hybrid_claim_D06_5ebca0cc_1 ;
+    ns1:inDataset ns1:demo_synthetic_dataset ;
+    ns1:isSynthetic true ;
+    ns1:paraphrase "According to one account, Cyrus was merciful; another account calls him cruel." ;
+    ns1:sourceLocator "D06" .
+
+ns1:hybrid_excerpt_D08_d247fc65 a ns1:Excerpt ;
+    ns1:depictsAction ns1:hybrid_action_D08_d247fc65_0,
+        ns1:hybrid_action_D08_d247fc65_1 ;
+    ns1:fromSource ns1:hybrid_source_synthetic_demo_ebdc2ffc ;
+    ns1:hasHistoricalContext ns1:hybrid_historical_D08_d247fc65 ;
+    ns1:hasNarrativeClaim ns1:hybrid_claim_D08_d247fc65_0,
+        ns1:hybrid_claim_D08_d247fc65_1 ;
+    ns1:inDataset ns1:demo_synthetic_dataset ;
+    ns1:isSynthetic true ;
+    ns1:paraphrase "The army entered Babylon, while Cyrus remained outside." ;
+    ns1:sourceLocator "D08" .
+
+ns1:source_cyropaedia a ns1:Source ;
+    dcterms:creator "Xenophon" ;
+    dcterms:identifier <https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0204%3Abook%3D8%3Achapter%3D2> ;
+    dcterms:title "Cyropaedia" ;
+    ns1:hasNarratorContext ns1:narrator_context_cyropaedia .
+
+ns1:EpistemicStatus a owl:Class .
+
+ns1:LLMMethod a ns1:InterpretationMethod ;
+    rdfs:label "Language model proposal"@en .
+
+ns1:Pending a ns1:ReviewStatus ;
+    rdfs:label "Pending human review"@en .
+
+ns1:Restorer a ns1:TacitRole ;
+    rdfs:label "Restorer"@en .
+
+ns1:source_cylinder a ns1:Source ;
+    dcterms:creator "Ancient Babylonian royal inscription" ;
+    dcterms:identifier <https://www.livius.org/sources/content/cyrus-cylinder/cyrus-cylinder-translation/> ;
+    dcterms:title "Cyrus Cylinder" ;
+    ns1:hasNarratorContext ns1:narrator_context_cylinder .
+
+ns1:source_histories a ns1:Source ;
+    dcterms:creator "Herodotus" ;
+    dcterms:identifier <https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Herodotus/1b*.html> ;
+    dcterms:title "Histories Book I" ;
+    ns1:hasNarratorContext ns1:narrator_context_histories .
+
+ns1:Agent a owl:Class ;
+    rdfs:label "Narrative actor"@en .
+
+ns1:GoodGovernance a owl:Class ;
+    rdfs:label "Good governance action"@en ;
+    rdfs:subClassOf ns1:Action .
+
+ns1:Restoration a owl:Class ;
+    rdfs:label "Restoration action"@en ;
+    rdfs:subClassOf ns1:Action .
+
+ns1:RuleGovernance a ns1:Rule ;
+    rdfs:label "Good governance action suggests Ideal ruler"@en .
+
+ns1:Source a owl:Class ;
+    rdfs:label "Source"@en .
+
+ns1:hybrid_excerpt_D01_b627b6c8 a ns1:Excerpt ;
+    ns1:depictsAction ns1:hybrid_action_D01_b627b6c8_0,
+        ns1:hybrid_action_D01_b627b6c8_1 ;
+    ns1:fromSource ns1:hybrid_source_synthetic_demo_ebdc2ffc ;
+    ns1:hasHistoricalContext ns1:hybrid_historical_D01_b627b6c8 ;
+    ns1:hasNarrativeClaim ns1:hybrid_claim_D01_b627b6c8_0,
+        ns1:hybrid_claim_D01_b627b6c8_1 ;
+    ns1:inDataset ns1:demo_synthetic_dataset ;
+    ns1:isSynthetic true ;
+    ns1:paraphrase "Cyrus restored the damaged shrine and rewarded its workers." ;
+    ns1:sourceLocator "D01" .
+
+ns1:hybrid_excerpt_D04_1dafca8e a ns1:Excerpt ;
+    ns1:depictsAction ns1:hybrid_action_D04_1dafca8e_0,
+        ns1:hybrid_action_D04_1dafca8e_1 ;
+    ns1:fromSource ns1:hybrid_source_synthetic_demo_ebdc2ffc ;
+    ns1:hasHistoricalContext ns1:hybrid_historical_D04_1dafca8e ;
+    ns1:hasNarrativeClaim ns1:hybrid_claim_D04_1dafca8e_0,
+        ns1:hybrid_claim_D04_1dafca8e_1 ;
+    ns1:inDataset ns1:demo_synthetic_dataset ;
+    ns1:isSynthetic true ;
+    ns1:paraphrase "Cyrus captured the fortress, but Araspes spared the captives." ;
+    ns1:sourceLocator "D04" .
+
+ns1:hybrid_excerpt_D07_d0af77a7 a ns1:Excerpt ;
+    ns1:depictsAction ns1:hybrid_action_D07_d0af77a7_0,
+        ns1:hybrid_action_D07_d0af77a7_1 ;
+    ns1:fromSource ns1:hybrid_source_synthetic_demo_ebdc2ffc ;
+    ns1:hasHistoricalContext ns1:hybrid_historical_D07_d0af77a7 ;
+    ns1:hasNarrativeClaim ns1:hybrid_claim_D07_d0af77a7_0,
+        ns1:hybrid_claim_D07_d0af77a7_1 ;
+    ns1:inDataset ns1:demo_synthetic_dataset ;
+    ns1:isSynthetic true ;
+    ns1:paraphrase "Cyrus repaired the city walls and sent food to displaced families." ;
+    ns1:sourceLocator "D07" .
+
+ns1:hybrid_excerpt_D11_2aecefe6 a ns1:Excerpt ;
+    ns1:depictsAction ns1:hybrid_action_D11_2aecefe6_0,
+        ns1:hybrid_action_D11_2aecefe6_1 ;
+    ns1:fromSource ns1:hybrid_source_synthetic_demo_ebdc2ffc ;
+    ns1:hasHistoricalContext ns1:hybrid_historical_D11_2aecefe6 ;
+    ns1:hasNarrativeClaim ns1:hybrid_claim_D11_2aecefe6_0,
+        ns1:hybrid_claim_D11_2aecefe6_1 ;
+    ns1:inDataset ns1:demo_synthetic_dataset ;
+    ns1:isSynthetic true ;
+    ns1:paraphrase "Cyrus established new courts and resolved disputes peacefully." ;
+    ns1:sourceLocator "D11" .
+
+ns1:Conqueror a ns1:TacitRole ;
+    rdfs:label "Conqueror"@en .
+
+ns1:Conquest a owl:Class ;
+    rdfs:label "Conquest action"@en ;
+    rdfs:subClassOf ns1:Action .
+
+ns1:IdealRuler a ns1:TacitRole ;
+    rdfs:label "Ideal ruler"@en ;
+    rdfs:comment "Operational shorthand for selected care, mercy, relief and reward cues; interpretive, contested, and source-specific."@en .
+
+ns1:NarratorContext a owl:Class ;
+    rdfs:label "Narrator's time and viewpoint"@en .
+
+ns1:AIProposal a owl:Class ;
+    rdfs:label "Unreviewed AI role proposal"@en ;
+    owl:disjointWith ns1:Depiction .
+
+ns1:TacitImplication a owl:Class ;
+    rdfs:label "Qualified tacit implication"@en ;
+    rdfs:comment "A small set of source-grounded presuppositions or possible human and political consequences. These are project interpretations, not newly verified historical events."@en .
+
+ns1:Approved a ns1:ReviewStatus ;
+    rdfs:label "Human reviewed"@en .
+
+ns1:CuratedDemoMethod a ns1:InterpretationMethod ;
+    rdfs:label "Curated demonstration annotation"@en .
+
+ns1:CuratedReviewRule a ns1:Rule ;
+    rdfs:label "Curated demonstration annotation" .
+
+ns1:Rule a owl:Class ;
+    rdfs:label "Interpretive rule"@en .
+
+ns1:demo_synthetic_dataset a ns1:Dataset ;
+    rdfs:label "Constructed demonstration passages" .
+
+ns1:hybrid_source_synthetic_demo_ebdc2ffc a ns1:Source ;
+    dcterms:title "Constructed methodological test cases (not a historical source)" ;
+    ns1:hasNarratorContext ns1:hybrid_narrator_synthetic_demo_ebdc2ffc .
+
+ns1:Asserted a ns1:EpistemicStatus ;
+    rdfs:label "Asserted within narrative"@en .
+
+ns1:TacitRole a owl:Class ;
+    rdfs:label "Tacit role (interpretive category)"@en .
+
+ns1:Positive a ns1:Polarity ;
+    rdfs:label "Positive"@en ;
+    owl:differentFrom ns1:Negative .
+
+ns1:NarrativeClaim a owl:Class ;
+    rdfs:label "Narrative claim"@en .
+
+ns1:HistoricalContext a owl:Class ;
+    rdfs:label "Narrated historical setting"@en .
+
+ns1:Action a owl:Class ;
+    rdfs:label "Narrated action"@en .
+
+ns1:Depiction a owl:Class ;
+    rdfs:label "Source-grounded depiction"@en ;
+    rdfs:comment "Reifies a role assignment so source, passage, triggering action, and rule remain attached."@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty ns1:hasEvidence ;
+            owl:someValuesFrom ns1:Excerpt ],
+        [ a owl:Restriction ;
+            owl:onProperty ns1:portraysAs ;
+            owl:someValuesFrom ns1:TacitRole ],
+        [ a owl:Restriction ;
+            owl:onProperty ns1:hasSubject ;
+            owl:someValuesFrom ns1:Agent ],
+        [ a owl:Restriction ;
+            owl:onProperty ns1:triggeredBy ;
+            owl:someValuesFrom ns1:Action ],
+        [ a owl:Restriction ;
+            owl:onProperty ns1:derivedBy ;
+            owl:someValuesFrom ns1:Rule ] .
+
+ns1:EvidenceSpan a owl:Class ;
+    rdfs:label "Exact evidence span"@en .
+
+ns1:Excerpt a owl:Class ;
+    rdfs:label "Excerpt"@en .
+
+ns1:Cyrus a ns1:Person ;
+    rdfs:label "Cyrus the Great"@en .
+
