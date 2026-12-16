@@ -103,6 +103,14 @@ See [verification notes](docs/VERIFICATION.md) for the exact scope and limitatio
 
 ## Research materials and academic attribution
 
-The initial KRKE project was developed by **Shabnam Kishanifarahani, Saman Abdolrashidi, and Mahboobeh Shafaei Darestani**. This follow-up hybrid implementation is presented as a **prototype extension prepared with AI assistance**, not as a validated research result or an assertion of the group's endorsement of every proposed change. The historical references and source locations are documented in [`docs/sources.md`](docs/sources.md). Synthetic examples are clearly distinguished from passages derived from those sources. The original project also draws on the domain and workflow of Saman Abdolrashidi’s earlier Cyrus LODLAM project, without copying its dataset into the KRKE graph.
+Both the original rule-based KRKE project and its hybrid extension were developed collaboratively by **Shabnam Kishanifarahani, Saman Abdolrashidi, and Mahboobeh Shafaei Darestani** at the University of Bologna.
 
-**License:** No license has been selected for this repository. Publication alone does not grant a general reuse license; clarify code and data rights with the collaborators before licensing or redistributing beyond the intended academic review.
+This repository presents a personal academic portfolio copy of the collaborative project.
+
+**Original group repository:** [Cyrus-Unspoken-KRKE/KRKE](https://github.com/Cyrus-Unspoken-KRKE/KRKE)
+
+The hybrid extension was developed with AI assistance and remains an experimental research prototype rather than an empirically validated research result.
+
+The historical references and source locations are documented in `docs/sources.md`. Synthetic examples are clearly distinguished from passages derived from those sources.
+
+The original project also draws on the domain and workflow of Saman Abdolrashidi’s earlier Cyrus LODLAM project, without copying its dataset into the KRKE graph.
