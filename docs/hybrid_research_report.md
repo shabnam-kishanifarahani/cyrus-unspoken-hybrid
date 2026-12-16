@@ -1,5 +1,7 @@
 # Cyrus Unspoken: A Review-First Neuro-Symbolic Research Extension
 
+Collaboratively developed by Shabnam Kishanifarahani, Saman Abdolrashidi, and Mahboobeh Shafaei Darestani at the University of Bologna.
+
 ## Summary
 
 The original project represented selected actions described in three works about Cyrus the Great as a collection of source-linked RDF depictions. It used 14 curated English paraphrases and a small set of Python phrase patterns and role rules. Its perfect internal agreement score was not an external accuracy estimate. The extension does not discard that original work. Instead, it makes ontology-guided AI interpretation possible on new passages and introduces separate claim, evidence, and reviewer-state entities.
