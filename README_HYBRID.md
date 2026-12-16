@@ -1,6 +1,8 @@
 # CYRUS UNSPOKEN / HYBRID
 ### Ontology-guided narrative interpretation — research extension, November 2026
 
+Collaboratively developed by Shabnam Kishanifarahani, Saman Abdolrashidi, and Mahboobeh Shafaei Darestani at the University of Bologna.
+
 **Detailed technical guide.** This public-repository version retains the baseline implementation (`src/`, `data/excerpts.csv`, `ontology/cyrus_unspoken.ttl`, `queries/`, `output/`, `web/index.html`) and saves the original project README in `docs/README_ORIGINAL_KRKE.md`. It also contains the separately identified hybrid extension. The new version responds to Prof. Gangemi's feedback about flexible role formation, contextual reasoning, negation, uncertainty, and the limitations of hand-written phrase rules.
 
 ## What works immediately without an AI account
